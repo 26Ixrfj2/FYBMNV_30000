@@ -1,0 +1,18 @@
+{
+  "a365Id": 42114,
+  "myAnimeListId": 63392,
+  "anilistId": 204270,
+  "aniDbId": 19910,
+  "year": 2026,
+  "type": "special",
+  "numberOfEpisodes": 1,
+  "titles": {
+    "ru": "Специальный памятный показ к тридцатилетию «Евангелиона»",
+    "romaji": "Evangelion: Housou 30-shuunen Kinen Tokubetsu Kougyou",
+    "en": "Evangelion 30th Anniversary Special",
+    "ja": "エヴァンゲリオン 放送30周年記念特別興行"
+  },
+  "kitsuId": "50575",
+  "tmdbId": null,
+  "tmdbDone": true
+}
