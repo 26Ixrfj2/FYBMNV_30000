@@ -1,0 +1,146 @@
+var episodesKitsu = {
+  "E1": {
+    "number": 1,
+    "title": "Episode 1",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E2": {
+    "number": 2,
+    "title": "Episode 2",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E3": {
+    "number": 3,
+    "title": "Episode 3",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E4": {
+    "number": 4,
+    "title": "Episode 4",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E5": {
+    "number": 5,
+    "title": "Episode 5",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E6": {
+    "number": 6,
+    "title": "Episode 6",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E7": {
+    "number": 7,
+    "title": "Episode 7",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E8": {
+    "number": 8,
+    "title": "Episode 8",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E9": {
+    "number": 9,
+    "title": "Episode 9",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E10": {
+    "number": 10,
+    "title": "Episode 10",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E11": {
+    "number": 11,
+    "title": "Episode 11",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E12": {
+    "number": 12,
+    "title": "Episode 12",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E13": {
+    "number": 13,
+    "title": "Episode 13",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E14": {
+    "number": 14,
+    "title": "Episode 14",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E15": {
+    "number": 15,
+    "title": "Episode 15",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E16": {
+    "number": 16,
+    "title": "Episode 16",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E17": {
+    "number": 17,
+    "title": "Episode 17",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E18": {
+    "number": 18,
+    "title": "Episode 18",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  }
+};

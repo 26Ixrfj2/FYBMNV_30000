@@ -1,0 +1,42 @@
+var episodesKitsu = {
+  "E1": {
+    "number": 1,
+    "title": "Episode 1",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E2": {
+    "number": 2,
+    "title": "Episode 2",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E3": {
+    "number": 3,
+    "title": "Episode 3",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E4": {
+    "number": 4,
+    "title": "Episode 4",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  },
+  "E5": {
+    "number": 5,
+    "title": "Episode 5",
+    "desc": "",
+    "duration": "",
+    "airdate": "",
+    "image": null
+  }
+};
