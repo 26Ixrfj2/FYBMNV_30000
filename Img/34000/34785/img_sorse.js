@@ -1,0 +1,13 @@
+const imgSorse = {
+  "id": 34785,
+  "bucket": "34000",
+  "covers": [],
+  "episodes": {},
+  "logos": {
+    "main": "",
+    "ru": [],
+    "ja": [],
+    "other": []
+  },
+  "other": []
+};
