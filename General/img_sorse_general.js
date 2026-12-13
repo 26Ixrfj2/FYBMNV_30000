@@ -1,4 +1,16 @@
 const imgSorseGeneral = {
+  "17798": {
+    "bucket": "17000",
+    "imgSorsePath": "Img/17000/17798/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "19805": {
     "bucket": "19000",
     "imgSorsePath": "Img/19000/19805/img_sorse.js",
@@ -55,6 +67,33 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/24108_ja_3.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/24108_ja_4.svg"
       ],
+      "other": []
+    }
+  },
+  "24144": {
+    "bucket": "24000",
+    "imgSorsePath": "Img/24000/24144/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/24144T1.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/24000/24144/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -126,6 +165,89 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "25194": {
+    "bucket": "25000",
+    "imgSorsePath": "Img/25000/25194/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/25194T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/25194T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/25194T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/25194T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/25194T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/25194T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/25194T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25194/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "25708": {
+    "bucket": "25000",
+    "imgSorsePath": "Img/25000/25708/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/25708T16.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25708/E8.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "25719": {
     "bucket": "25000",
     "imgSorsePath": "Img/25000/25719/img_sorse.js",
@@ -151,6 +273,169 @@ const imgSorseGeneral = {
     "imgSorsePath": "Img/25000/25818/img_sorse.js",
     "covers": [],
     "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "25831": {
+    "bucket": "25000",
+    "imgSorsePath": "Img/25000/25831/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/25831T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E3.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25831/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "25872": {
+    "bucket": "25000",
+    "imgSorsePath": "Img/25000/25872/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/25872T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/25872T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/25872T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/25872T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25872/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "25966": {
+    "bucket": "25000",
+    "imgSorsePath": "Img/25000/25966/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/25966T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/25966T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/25000/25966/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "26175": {
+    "bucket": "26000",
+    "imgSorsePath": "Img/26000/26175/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/26000/26175/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "28094": {
+    "bucket": "28000",
+    "imgSorsePath": "Img/28000/28094/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/28094T12.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28094/E18.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -195,6 +480,60 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "28348": {
+    "bucket": "28000",
+    "imgSorsePath": "Img/28000/28348/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/28348T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E26.jpg",
+      "E27": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E27.jpg",
+      "E28": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E28.jpg",
+      "E29": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E29.jpg",
+      "E30": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28348/E30.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "28440": {
     "bucket": "28000",
     "imgSorsePath": "Img/28000/28440/img_sorse.js",
@@ -213,6 +552,291 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28440/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28440/E12.jpg",
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28440/E13.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/28440.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/28440_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/28440_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/28440_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/28440_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/28440_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/28440_ja_5.png"
+      ],
+      "other": []
+    }
+  },
+  "28540": {
+    "bucket": "28000",
+    "imgSorsePath": "Img/28000/28540/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28540/28540T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28540/28540T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28540/28540T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28540/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/28000/28540/E2.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "28696": {
+    "bucket": "28000",
+    "imgSorsePath": "Img/28000/28696/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "28734": {
+    "bucket": "28000",
+    "imgSorsePath": "Img/28000/28734/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "29892": {
+    "bucket": "29000",
+    "imgSorsePath": "Img/29000/29892/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "29995": {
+    "bucket": "29000",
+    "imgSorsePath": "Img/29000/29995/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T27.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T28.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T29.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T30.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T31.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T32.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T33.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T34.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T35.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T36.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T37.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T38.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T39.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T40.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T41.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T42.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T43.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T44.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T45.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T46.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/29995T47.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/29000/29995/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "30044": {
+    "bucket": "30000",
+    "imgSorsePath": "Img/30000/30044/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/30044T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/30044T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/30044T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/30044T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30044/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "30492": {
+    "bucket": "30000",
+    "imgSorsePath": "Img/30000/30492/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T27.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T28.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T29.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T30.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "31231": {
+    "bucket": "31000",
+    "imgSorsePath": "Img/31000/31231/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/31231T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/31231T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/31231T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/31231T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/31231T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/31231T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/31231T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31231/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "31865": {
+    "bucket": "31000",
+    "imgSorsePath": "Img/31000/31865/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/31865T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/31865T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/31865T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/31000/31865/E13.jpg"
     },
     "logos": {
       "main": "",
@@ -252,6 +876,72 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "32523": {
+    "bucket": "32000",
+    "imgSorsePath": "Img/32000/32523/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/32523T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32523/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "32559": {
+    "bucket": "32000",
+    "imgSorsePath": "Img/32000/32559/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/32559T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/32559T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/32559T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32559/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "32689": {
     "bucket": "32000",
     "imgSorsePath": "Img/32000/32689/img_sorse.js",
@@ -282,6 +972,46 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/32689_ja_2.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/32689_ja_3.png"
       ],
+      "other": []
+    }
+  },
+  "32712": {
+    "bucket": "32000",
+    "imgSorsePath": "Img/32000/32712/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/32712T14.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32712/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -323,10 +1053,97 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "32797": {
+    "bucket": "32000",
+    "imgSorsePath": "Img/32000/32797/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/32797T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32797/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "32920": {
+    "bucket": "32000",
+    "imgSorsePath": "Img/32000/32920/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32920/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "32922": {
+    "bucket": "32000",
+    "imgSorsePath": "Img/32000/32922/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/32000/32922/E9.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "33006": {
     "bucket": "33000",
     "imgSorsePath": "Img/33000/33006/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33006/33006T1.jpg"
+    ],
     "episodes": {},
     "logos": {
       "main": "",
@@ -363,6 +1180,175 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "33196": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33196/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/33196T15.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33196/E22.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33197": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33197/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33199": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33199/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/33199T17.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33199/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33215": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33215/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/33215T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33215/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33220": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33220/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/33220T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/33220T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/33220T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33220/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "33294": {
     "bucket": "33000",
     "imgSorsePath": "Img/33000/33294/img_sorse.js",
@@ -380,6 +1366,69 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33294/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33294/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33294/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33375": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33375/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/33375T25.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33375/E24.jpg"
     },
     "logos": {
       "main": "",
@@ -440,6 +1489,143 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33607/E13.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33607.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33607_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33607_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33607_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33607_ja_4.png"
+      ],
+      "other": []
+    }
+  },
+  "33653": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33653/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/33653T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33653/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33830": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33830/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/33830T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33830/E10.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33837": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33837/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/33837T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/33837T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/33837T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33837/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33838": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33838/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "33856": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33856/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/33856T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/33856T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/33856T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33856/E5.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -465,6 +1651,24 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33876/E12.jpg",
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/33000/33876/E13.jpg"
     },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33876.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33876_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33876_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33876_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/33876_ja_3.png"
+      ],
+      "other": []
+    }
+  },
+  "33951": {
+    "bucket": "33000",
+    "imgSorsePath": "Img/33000/33951/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -594,6 +1798,106 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "34012": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34012/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/34012T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34012/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "34125": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34125/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/34125T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/34125T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/34125T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/34125T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34125/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "34126": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34126/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/34126T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/34126T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/34126T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/34126T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/34126T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/34126T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34126/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "34169": {
     "bucket": "34000",
     "imgSorsePath": "Img/34000/34169/img_sorse.js",
@@ -629,6 +1933,81 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/34169_ja.png"
       ],
+      "other": []
+    }
+  },
+  "34225": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34225/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/34225T19.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34225/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "34305": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34305/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/34305T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/34305T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/34305T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34305/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -695,11 +2074,119 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "34769": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34769/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "34785": {
     "bucket": "34000",
     "imgSorsePath": "Img/34000/34785/img_sorse.js",
     "covers": [],
     "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "34835": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34835/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34835/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "34836": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34836/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34836/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "34844": {
+    "bucket": "34000",
+    "imgSorsePath": "Img/34000/34844/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/34844T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/34844T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/34844T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/34844T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/34844T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/34000/34844/E26.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -835,6 +2322,78 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "35004": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35004/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/35004T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/35004T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/35004T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/35004T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35004/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35009": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35009/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/35009T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/35009T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/35009T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/35009T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/35009T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/35009T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/35009T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35009/E21.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "35010": {
     "bucket": "35000",
     "imgSorsePath": "Img/35000/35010/img_sorse.js",
@@ -908,17 +2467,232 @@ const imgSorseGeneral = {
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35027/E6.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ru_3.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ja_5.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35027_ja_6.svg"
+      ],
       "other": []
     }
   },
   "35041": {
     "bucket": "35000",
     "imgSorsePath": "Img/35000/35041/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/35041T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35041/E1.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35052": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35052/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/35052T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/35052T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/35052T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35052/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35161": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35161/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/35161T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35161/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35169": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35169/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/35169T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/35169T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/35169T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/35169T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35169/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35226": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35226/img_sorse.js",
     "covers": [],
     "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35295": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35295/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/35295T1.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35295/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35513": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35513/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T27.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T28.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T29.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T30.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T31.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T32.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E13.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -970,9 +2744,15 @@ const imgSorseGeneral = {
       "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35534/E24.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35534.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35534_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35534_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35534_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35534_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -1134,9 +2914,15 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35620/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35620.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35620_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35620_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35620_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35620_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -1167,6 +2953,43 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35641_ja.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35641_ja_2.png"
       ],
+      "other": []
+    }
+  },
+  "35644": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35644/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35644/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35655": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35655/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -1215,6 +3038,80 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35675/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35675/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35675/E12.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35675.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35675_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35675_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35675_ru_3.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35675_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35675_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35675_ja_3.png"
+      ],
+      "other": []
+    }
+  },
+  "35678": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35678/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/35678T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35678/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35719": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35719/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/35719T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/35719T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/35719T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/35719T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35719/E12.jpg"
     },
     "logos": {
       "main": "",
@@ -1364,6 +3261,162 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35778/E11.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35778.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35778_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35778_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35778_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35778_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35778_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/35778_ja_4.png"
+      ],
+      "other": []
+    }
+  },
+  "35843": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35843/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/35843T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/35843T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/35843T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35843/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35865": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35865/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/35865T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/35865T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/35865T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/35865T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/35865T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35865/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35893": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35893/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/35893T18.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35893/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35898": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35898/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/35898T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/35898T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/35898T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/35898T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/35898T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35898/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -1375,6 +3428,323 @@ const imgSorseGeneral = {
     "imgSorsePath": "Img/35000/35933/img_sorse.js",
     "covers": [],
     "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "35949": {
+    "bucket": "35000",
+    "imgSorsePath": "Img/35000/35949/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/35949T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/35949T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/35949T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/35949T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35949/E11.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36017": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36017/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/36017T12.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36017/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36051": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36051/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/36051T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/36051T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/36051T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/36051T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/36051T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/36051T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/36051T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36051/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36087": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36087/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/36087T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/36087T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/36087T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36087/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36125": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36125/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/36125T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/36125T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/36125T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/36125T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/36125T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36125/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36137": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36137/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/36137T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/36137T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/36137T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/36137T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/36137T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36137/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36204": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36204/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36204/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36205": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36205/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/36205T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/36205T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/36205T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/36205T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36205/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36208": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36208/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/36208T12.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36208/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36299": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36299/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/36299T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/36299T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/36299T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/36299T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/36299T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/36299T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/36299T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36299/E12.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -1408,6 +3778,151 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36331/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36331/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36331/E12.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ja_5.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36331_ja_6.svg"
+      ],
+      "other": []
+    }
+  },
+  "36352": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36352/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/36352T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/36352T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/36352T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36352/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36364": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36364/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/36364T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/36364T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/36364T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/36364T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/36364T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36364/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36369": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36369/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/36369T13.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36369/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36375": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36375/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/36375T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36375/E12.jpg"
     },
     "logos": {
       "main": "",
@@ -1448,6 +3963,77 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36378/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36378/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36378/E12.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36378.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36378_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36378_ja_2.png"
+      ],
+      "other": []
+    }
+  },
+  "36379": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36379/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/36379T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/36379T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/36379T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/36379T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/36379T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36379/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36386": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36386/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/36386T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36386/E13.jpg"
     },
     "logos": {
       "main": "",
@@ -1520,9 +4106,21 @@ const imgSorseGeneral = {
       "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36388/E24.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ru_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ru_4.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ja_5.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36388_ja_6.png"
+      ],
       "other": []
     }
   },
@@ -1545,9 +4143,14 @@ const imgSorseGeneral = {
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36395/E8.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36395.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36395_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36395_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36395_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -1573,9 +4176,12 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36399/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36399.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36399_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36399_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -1684,12 +4290,23 @@ const imgSorseGeneral = {
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E7.jpg",
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E8.jpg",
-      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E9.jpg"
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja_2.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja_3.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja_4.svg"
+      ],
       "other": []
     }
   },
@@ -1718,6 +4335,125 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36421/E13.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36421.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36421_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36421_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "36436": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36436/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/36436T12.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36436/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36442": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36442/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/36442T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/36442T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36442/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36460": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36460/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36460/36460T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36460/36460T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36460/36460T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36460/36460T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36460/36460T5.jpg"
+    ],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36512": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36512/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/36512T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/36512T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/36512T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/36512T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/36512T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36512/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -1736,10 +4472,117 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "36530": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36530/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/36530T15.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36530/E14.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36546": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36546/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/36546T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/36546T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/36546T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/36546T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36546/E10.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36561": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36561/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/36561T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/36561T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/36561T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/36561T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/36561T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/36561T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/36561T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36561/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "36565": {
     "bucket": "36000",
     "imgSorsePath": "Img/36000/36565/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36565/36565T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36565/36565T2.jpg"
+    ],
     "episodes": {},
     "logos": {
       "main": "",
@@ -1782,6 +4625,78 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "36591": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36591/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36591/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36602": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36602/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/36602T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36602/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "36603": {
     "bucket": "36000",
     "imgSorsePath": "Img/36000/36603/img_sorse.js",
@@ -1803,6 +4718,40 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36603/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36603/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36603/E12.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36603.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36603_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36603_ja_2.png"
+      ],
+      "other": []
+    }
+  },
+  "36604": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36604/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/36604T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/36604T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/36604T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/36604T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/36604T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36604/E12.jpg"
     },
     "logos": {
       "main": "",
@@ -1837,6 +4786,50 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36609_ja.png"
       ],
+      "other": []
+    }
+  },
+  "36618": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36618/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36622": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36622/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/36622T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/36622T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/36622T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/36622T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/36622T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/36622T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36622/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -1899,9 +4892,11 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36635/E13.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36635.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36635_ja.png"
+      ],
       "other": []
     }
   },
@@ -2030,6 +5025,18 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "36660": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36660/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "36662": {
     "bucket": "36000",
     "imgSorsePath": "Img/36000/36662/img_sorse.js",
@@ -2062,6 +5069,211 @@ const imgSorseGeneral = {
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36662/E8.jpg",
       "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36662/E9.jpg",
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36662/E10.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36662.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36662_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36662_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36662_ja_2.png"
+      ],
+      "other": []
+    }
+  },
+  "36670": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36670/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/36670T15.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36670/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36674": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36674/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T27.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T28.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T29.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T30.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T31.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T32.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T33.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T34.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T35.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T36.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/36674T37.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36674/E11.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36690": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36690/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/36690T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/36690T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/36690T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/36690T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/36690T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36690/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36720": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36720/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/36720T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/36720T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/36720T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/36720T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/36720T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36720/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36725": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36725/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/36725T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/36725T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/36725T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/36725T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/36725T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/36725T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/36725T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36725/E13.jpg"
     },
     "logos": {
       "main": "",
@@ -2122,9 +5334,20 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36746/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ru_3.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ja_4.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ja_5.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36746_ja_6.svg"
+      ],
       "other": []
     }
   },
@@ -2152,6 +5375,39 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36760/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36760/E12.jpg",
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36760/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36763": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36763/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/36763T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/36763T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/36763T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/36763T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/36763T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/36763T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/36763T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36763/E12.jpg"
     },
     "logos": {
       "main": "",
@@ -2207,6 +5463,81 @@ const imgSorseGeneral = {
       "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36775/E24.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36775.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36775_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36775_ja_2.png"
+      ],
+      "other": []
+    }
+  },
+  "36779": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36779/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/36779T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E26.jpg",
+      "E27": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E27.jpg",
+      "E28": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E28.jpg",
+      "E29": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E29.jpg",
+      "E30": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E30.jpg",
+      "E31": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E31.jpg",
+      "E32": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E32.jpg",
+      "E33": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E33.jpg",
+      "E34": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E34.jpg",
+      "E35": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E35.jpg",
+      "E36": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E36.jpg",
+      "E37": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E37.jpg",
+      "E38": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E38.jpg",
+      "E39": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E39.jpg",
+      "E40": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E40.jpg",
+      "E41": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E41.jpg",
+      "E42": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E42.jpg",
+      "E43": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E43.jpg",
+      "E44": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E44.jpg",
+      "E45": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E45.jpg",
+      "E46": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E46.jpg",
+      "E47": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E47.jpg",
+      "E48": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36779/E48.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -2243,7 +5574,334 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36802/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36802/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36802/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36802/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36802/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36802/E9.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36802.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36802_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "36807": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36807/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/36807T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36807/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36817": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36817/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/36817T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/36817T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/36817T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/36817T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/36817T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36817/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36824": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36824/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/36824T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/36824T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/36824T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/36824T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/36824T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36824/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36826": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36826/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/36826T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/36826T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/36826T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/36826T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36826/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36827": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36827/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/36827T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/36827T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/36827T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/36827T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36827/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36830": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36830/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/36830T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/36830T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36830/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36831": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36831/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/36831T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/36831T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/36831T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36831/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36843": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36843/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/36843T16.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36843/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36847": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36847/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/36847T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/36847T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/36847T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/36847T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/36847T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36847/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36850": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36850/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/36850T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36850/E12.jpg"
     },
     "logos": {
       "main": "",
@@ -2255,7 +5913,14 @@ const imgSorseGeneral = {
   "36851": {
     "bucket": "36000",
     "imgSorsePath": "Img/36000/36851/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36851/36851T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36851/36851T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36851/36851T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36851/36851T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36851/36851T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36851/36851T6.jpg"
+    ],
     "episodes": {},
     "logos": {
       "main": "",
@@ -2297,6 +5962,52 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36855_ja_2.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36855_ja_3.svg"
       ],
+      "other": []
+    }
+  },
+  "36863": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36863/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/36863T20.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36863/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -2368,9 +6079,16 @@ const imgSorseGeneral = {
       "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36866/E14.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36866.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36866_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36866_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36866_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36866_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36866_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -2424,6 +6142,84 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "36869": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36869/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/36869T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/36869T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36869/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36878": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36878/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36878/E11.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36882": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36882/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36882/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "36884": {
     "bucket": "36000",
     "imgSorsePath": "Img/36000/36884/img_sorse.js",
@@ -2447,6 +6243,63 @@ const imgSorseGeneral = {
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36884/E8.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36884.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36884_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36884_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "36888": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36888/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/36888T27.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36888/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -2458,6 +6311,109 @@ const imgSorseGeneral = {
     "imgSorsePath": "Img/36000/36898/img_sorse.js",
     "covers": [],
     "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36900": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36900/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T27.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T28.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T29.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/36900T30.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36900/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36906": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36906/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/36906T20.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36906/E13.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -2509,6 +6465,249 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36911/E13.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36911.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36911_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36911_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36911_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36911_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36911_ja_3.png"
+      ],
+      "other": []
+    }
+  },
+  "36929": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36929/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/36929T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/36929T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/36929T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/36929T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/36929T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/36929T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36929/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "36930": {
+    "bucket": "36000",
+    "imgSorsePath": "Img/36000/36930/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/36930T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36930/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37038": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37038/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37038/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37070": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37070/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/37070T1.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37070/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37080": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37080/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37080/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37081": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37081/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/37081T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/37081T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/37081T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37081/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37093": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37093/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/37093T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/37093T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/37093T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37093/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37094": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37094/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/37094T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/37094T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/37094T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/37094T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/37094T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/37094T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/37094T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37094/E13.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -2551,6 +6750,58 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37125_ja_3.svg",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37125_ja_4.svg"
       ],
+      "other": []
+    }
+  },
+  "37128": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37128/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/37128T14.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37128/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37130": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37130/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -2602,6 +6853,116 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "37135": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37135/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37140": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37140/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/37140T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/37140T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/37140T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/37140T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/37140T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37140/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37145": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37145/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/37145T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/37145T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/37145T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/37145T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37145/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37147": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37147/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37170": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37170/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37170/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "37172": {
     "bucket": "37000",
     "imgSorsePath": "Img/37000/37172/img_sorse.js",
@@ -2633,6 +6994,223 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37172_ja.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37172_ja_2.png"
       ],
+      "other": []
+    }
+  },
+  "37178": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37178/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/37178T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37178/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37179": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37179/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/37179T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37179/E14.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37186": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37186/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/37186T12.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37186/E4.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37203": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37203/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37208": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37208/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/37208T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/37208T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/37208T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/37208T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/37208T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37208/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37209": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37209/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37234": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37234/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/37234T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/37234T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/37234T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/37234T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/37234T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/37234T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/37234T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37234/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37239": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37239/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37239/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -2696,6 +7274,204 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37320/E13.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37320.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37320_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "37323": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37323/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/37323T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/37323T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/37323T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37323/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37326": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37326/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/37326T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37326/E25.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37362": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37362/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/37362T26.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37362/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37363": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37363/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/37363T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/37363T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/37363T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/37363T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/37363T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/37363T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/37363T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37363/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37365": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37365/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/37365T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/37365T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/37365T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/37365T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/37365T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/37365T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37365/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -2726,9 +7502,11 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37372/E13.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37372.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37372_ja.png"
+      ],
       "other": []
     }
   },
@@ -2763,11 +7541,193 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "37382": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37382/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37382/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "37383": {
     "bucket": "37000",
     "imgSorsePath": "Img/37000/37383/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/37383T17.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37383/E15.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37390": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37390/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/37390T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37390/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37395": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37395/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/37395T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37395/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37415": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37415/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/37415T15.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37415/E12.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -2823,9 +7783,15 @@ const imgSorseGeneral = {
       "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37419/E16.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37419.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37419_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37419_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37419_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37419_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -2852,6 +7818,57 @@ const imgSorseGeneral = {
       "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37425/E9.jpg",
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37425/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37425/E11.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37425.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37425_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37425_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37425_ja_2.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37425_ja_3.svg"
+      ],
+      "other": []
+    }
+  },
+  "37440": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37440/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/37440T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/37440T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/37440T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/37440T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/37440T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/37440T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/37440T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37440/E24.jpg"
     },
     "logos": {
       "main": "",
@@ -2906,6 +7923,41 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "37447": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37447/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/37447T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37447/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "37484": {
     "bucket": "37000",
     "imgSorsePath": "Img/37000/37484/img_sorse.js",
@@ -2923,8 +7975,130 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37484/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37484/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37484/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37484/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37484/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37484/E9.jpg"
     },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37484.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37484_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37484_ja_2.svg"
+      ],
+      "other": []
+    }
+  },
+  "37486": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37486/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/37486T14.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37486/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37505": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37505/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/37505T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/37505T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/37505T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/37505T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/37505T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37505/E10.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37529": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37529/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/37529T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37529/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37531": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37531/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -2973,6 +8147,106 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37532/E13.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37532_ja_5.png"
+      ],
+      "other": []
+    }
+  },
+  "37533": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37533/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/37533T16.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37533/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37535": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37535/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37536": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37536/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/37536T20.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37536/E2.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -3001,9 +8275,11 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37541/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37541.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37541_ja.png"
+      ],
       "other": []
     }
   },
@@ -3084,6 +8360,139 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "37578": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37578/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/37578T23.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37578/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37619": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37619/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/37619T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/37619T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37619/E11.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37638": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37638/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/37638T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/37638T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/37638T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/37638T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/37638T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/37638T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37638/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37644": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37644/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37645": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37645/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "37649": {
     "bucket": "37000",
     "imgSorsePath": "Img/37000/37649/img_sorse.js",
@@ -3141,9 +8550,17 @@ const imgSorseGeneral = {
       "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37649/E24.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37649.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37649_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37649_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37649_ru_3.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37649_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37649_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37649_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -3354,9 +8771,17 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37673/E10.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37673.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37673_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37673_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37673_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37673_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37673_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37673_ja_5.png"
+      ],
       "other": []
     }
   },
@@ -3402,9 +8827,15 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37688/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37688.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37688_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37688_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37688_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37688_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37688_ja_5.png"
+      ],
       "other": []
     }
   },
@@ -3462,6 +8893,55 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37690/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37690/E12.jpg"
     },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37690.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37690_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37690_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37690_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37690_ja_3.svg"
+      ],
+      "other": []
+    }
+  },
+  "37699": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37699/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/37699T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/37699T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/37699T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/37699T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/37699T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37699/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37721": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37721/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -3534,9 +9014,19 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37737/E11.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ru_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ru_4.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37737_ja_4.svg"
+      ],
       "other": []
     }
   },
@@ -3570,9 +9060,14 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37739/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37739.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37739_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37739_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37739_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37739_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -3602,9 +9097,15 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37741/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37741.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37741_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37741_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37741_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37741_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37741_ja_5.svg"
+      ],
       "other": []
     }
   },
@@ -3642,6 +9143,43 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37753_ja_3.svg",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37753_ja_4.svg"
       ],
+      "other": []
+    }
+  },
+  "37762": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37762/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/37762T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37762/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -3740,6 +9278,91 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37770/E11.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37770_ja_5.png"
+      ],
+      "other": []
+    }
+  },
+  "37783": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37783/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/37783T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/37783T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/37783T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/37783T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37783/E5.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37784": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37784/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/37784T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/37784T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/37784T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/37784T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37784/E5.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37787": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37787/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/37787T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/37787T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/37787T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/37787T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37787/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -3751,6 +9374,90 @@ const imgSorseGeneral = {
     "imgSorsePath": "Img/37000/37793/img_sorse.js",
     "covers": [],
     "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37795": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37795/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37795/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37796": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37796/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/37796T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/37796T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/37796T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37796/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37797": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37797/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/37797T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/37797T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/37797T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/37797T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37797/E12.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -3783,9 +9490,13 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37798/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37798.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37798_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37798_ja.png"
+      ],
       "other": []
     }
   },
@@ -3801,15 +9512,127 @@ const imgSorseGeneral = {
       "other": []
     }
   },
-  "37824": {
+  "37803": {
     "bucket": "37000",
-    "imgSorsePath": "Img/37000/37824/img_sorse.js",
+    "imgSorsePath": "Img/37000/37803/img_sorse.js",
     "covers": [],
     "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
       "ja": [],
+      "other": []
+    }
+  },
+  "37807": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37807/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/37807T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37807/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37808": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37808/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/37808T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/37808T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/37808T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37808/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37824": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37824/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/37824T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37824/E24.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37824.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37824_ja.png"
+      ],
       "other": []
     }
   },
@@ -3837,9 +9660,11 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37841/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37841.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37841_ja.png"
+      ],
       "other": []
     }
   },
@@ -3867,6 +9692,51 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37842/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37842/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37842/E12.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37842.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37842_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37842_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37842_ja_3.png"
+      ],
+      "other": []
+    }
+  },
+  "37850": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37850/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/37850T15.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37850/E12.jpg"
     },
     "logos": {
       "main": "",
@@ -3908,6 +9778,88 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "37858": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37858/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37858/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37871": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37871/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37871/E11.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37886": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37886/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/37886T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/37886T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/37886T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/37886T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/37886T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/37886T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37886/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "37891": {
     "bucket": "37000",
     "imgSorsePath": "Img/37000/37891/img_sorse.js",
@@ -3925,6 +9877,112 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37891_ja.png"
       ],
+      "other": []
+    }
+  },
+  "37940": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37940/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37942": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37942/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/37942T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/37942T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/37942T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/37942T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/37942T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/37942T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/37942T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37942/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37990": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37990/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/37990T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/37990T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/37990T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37990/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "37991": {
+    "bucket": "37000",
+    "imgSorsePath": "Img/37000/37991/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/37991T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/37991T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/37991T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/37991T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/37991T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/37991T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37991/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -3975,6 +10033,144 @@ const imgSorseGeneral = {
       "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/37000/37994/E24.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37994.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37994_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/37994_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "38002": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38002/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38002/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38020": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38020/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T27.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T28.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T29.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T30.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T31.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T32.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T33.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T34.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T35.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/38020T36.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38020/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38035": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38035/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/38035T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38035/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -4021,6 +10217,73 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38064/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38064.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38064_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38064_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38064_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38064_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38064_ja_4.png"
+      ],
+      "other": []
+    }
+  },
+  "38066": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38066/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/38066T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/38066T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/38066T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/38066T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/38066T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38066/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38072": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38072/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/38072T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/38072T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38072/E13.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -4049,6 +10312,174 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38086/E10.jpg",
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38086/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38086/E12.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38086.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38086_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "38089": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38089/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/38089T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/38089T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/38089T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/38089T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/38089T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38089/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38091": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38091/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38092": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38092/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/38092T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/38092T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/38092T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/38092T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/38092T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E26.jpg",
+      "E27": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E27.jpg",
+      "E28": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E28.jpg",
+      "E29": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E29.jpg",
+      "E30": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E30.jpg",
+      "E31": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E31.jpg",
+      "E32": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E32.jpg",
+      "E33": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E33.jpg",
+      "E34": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E34.jpg",
+      "E35": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E35.jpg",
+      "E36": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E36.jpg",
+      "E37": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E37.jpg",
+      "E38": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E38.jpg",
+      "E39": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E39.jpg",
+      "E40": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E40.jpg",
+      "E41": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E41.jpg",
+      "E42": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E42.jpg",
+      "E43": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E43.jpg",
+      "E44": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E44.jpg",
+      "E45": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E45.jpg",
+      "E46": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E46.jpg",
+      "E47": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E47.jpg",
+      "E48": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E48.jpg",
+      "E49": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38092/E49.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38105": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38105/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/38105T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38105/E21.jpg"
     },
     "logos": {
       "main": "",
@@ -4134,6 +10565,58 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "38126": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38126/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38129": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38129/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/38129T14.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38129/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "38130": {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38130/img_sorse.js",
@@ -4189,9 +10672,13 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38157/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38157.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38157_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38157_ja.png"
+      ],
       "other": []
     }
   },
@@ -4224,6 +10711,76 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38165/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38165/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38165/E6.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38165.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38165_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38165_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38165_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38165_ja_3.png"
+      ],
+      "other": []
+    }
+  },
+  "38188": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38188/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/38188T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/38188T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/38188T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/38188T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/38188T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/38188T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/38188T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38188/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38189": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38189/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/38189T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38189/E6.jpg"
     },
     "logos": {
       "main": "",
@@ -4264,6 +10821,41 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "38198": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38198/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/38198T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38198/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "38199": {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38199/img_sorse.js",
@@ -4300,6 +10892,38 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38199_ja_2.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38199_ja_3.png"
       ],
+      "other": []
+    }
+  },
+  "38218": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38218/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/38218T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/38218T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/38218T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/38218T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/38218T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/38218T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38218/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -4397,9 +11021,17 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38235/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38235.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38235_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38235_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38235_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38235_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38235_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38235_ja_5.png"
+      ],
       "other": []
     }
   },
@@ -4470,9 +11102,15 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38245/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38245.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38245_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38245_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38245_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38245_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38245_ja_5.svg"
+      ],
       "other": []
     }
   },
@@ -4515,6 +11153,56 @@ const imgSorseGeneral = {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38254/img_sorse.js",
     "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38254/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38254/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38254/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38254/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38254/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38254/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38254/E7.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38254.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38254_ru.png"
+      ],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38256": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38256/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38256/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38260": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38260/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38260/38260T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38260/38260T2.jpg"
+    ],
     "episodes": {},
     "logos": {
       "main": "",
@@ -4526,8 +11214,42 @@ const imgSorseGeneral = {
   "38261": {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38261/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/38261T13.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38261/E19.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -4538,8 +11260,180 @@ const imgSorseGeneral = {
   "38266": {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38266/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/38266T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/38266T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/38266T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38266/E26.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38272": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38272/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/38272T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/38272T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/38272T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/38272T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/38272T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/38272T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38272/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38274": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38274/img_sorse.js",
     "covers": [],
-    "episodes": {},
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38274/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38275": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38275/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/38275T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/38275T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/38275T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/38275T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/38275T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/38275T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/38275T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38275/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38281": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38281/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/38281T12.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38281/E24.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -4565,12 +11459,20 @@ const imgSorseGeneral = {
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E7.jpg",
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E8.jpg",
-      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E9.jpg"
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E10.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ru_3.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -4606,6 +11508,87 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38293/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38293/E12.jpg",
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38293/E13.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38293.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38293_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38293_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38293_ja_2.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38293_ja_3.svg"
+      ],
+      "other": []
+    }
+  },
+  "38294": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38294/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/38294T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/38294T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/38294T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/38294T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/38294T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/38294T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38294/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38303": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38303/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38309": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38309/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/38309T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/38309T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/38309T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/38309T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/38309T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/38309T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38309/E11.jpg"
     },
     "logos": {
       "main": "",
@@ -4690,9 +11673,23 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38331/E10.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ru_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ru_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ru_5.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ru_6.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ru_7.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38331_ja_5.png"
+      ],
       "other": []
     }
   },
@@ -4725,6 +11722,97 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38333_ja.png"
       ],
+      "other": []
+    }
+  },
+  "38339": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38339/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/38339T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/38339T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/38339T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/38339T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/38339T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/38339T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38339/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38342": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38342/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/38342T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38342/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38352": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38352/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -4761,6 +11849,190 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "38375": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38375/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/38375T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/38375T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/38375T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/38375T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38375/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38385": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38385/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38410": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38410/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/38410T13.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38410/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38438": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38438/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/38438T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/38438T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/38438T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/38438T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/38438T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38438/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38450": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38450/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38455": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38455/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38461": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38461/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/38461T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38461/E11.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38462": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38462/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "38495": {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38495/img_sorse.js",
@@ -4789,6 +12061,18 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38495_ja.png"
       ],
+      "other": []
+    }
+  },
+  "38512": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38512/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -4828,6 +12112,111 @@ const imgSorseGeneral = {
       "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38548/E14.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38548.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38548_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38548_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38548_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38548_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38548_ja_4.svg"
+      ],
+      "other": []
+    }
+  },
+  "38587": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38587/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38589": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38589/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/38589T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/38589T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38589/E26.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38594": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38594/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38619": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38619/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/38619T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/38619T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/38619T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/38619T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/38619T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/38619T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38619/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -4862,6 +12251,81 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "38714": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38714/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/38714T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/38714T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/38714T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38714/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38760": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38760/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/38760T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38760/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38805": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38805/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "38815": {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38815/img_sorse.js",
@@ -4887,8 +12351,11 @@ const imgSorseGeneral = {
       "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38815/E3.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38815.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38815_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38815_ru_2.png"
+      ],
       "ja": [],
       "other": []
     }
@@ -4917,9 +12384,16 @@ const imgSorseGeneral = {
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38881/E8.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38881.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38881_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38881_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38881_ru_3.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38881_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38881_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -4943,6 +12417,50 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38882/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38882/E12.jpg",
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38882/E13.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38882.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38882_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38882_ja_2.svg"
+      ],
+      "other": []
+    }
+  },
+  "38887": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38887/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/38887T15.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38887/E12.jpg"
     },
     "logos": {
       "main": "",
@@ -4974,6 +12492,77 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38925/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38925.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38925_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38925_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "38942": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38942/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/38942T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38942/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38945": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38945/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/38945T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/38945T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/38945T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/38945T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/38945T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38945/E12.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -4983,6 +12572,18 @@ const imgSorseGeneral = {
   "38953": {
     "bucket": "38000",
     "imgSorsePath": "Img/38000/38953/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38957": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38957/img_sorse.js",
     "covers": [],
     "episodes": {},
     "logos": {
@@ -5022,9 +12623,14 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38980/E13.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38980.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38980_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38980_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38980_ja_3.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38980_ja_4.svg"
+      ],
       "other": []
     }
   },
@@ -5126,6 +12732,21 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38984/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38984.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38984_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38984_ru_2.png"
+      ],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38994": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38994/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -5139,6 +12760,49 @@ const imgSorseGeneral = {
       "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38996/38996T1.jpg",
       "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38996/38996T2.jpg"
     ],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "38997": {
+    "bucket": "38000",
+    "imgSorsePath": "Img/38000/38997/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39005": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39005/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39005/39005T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39005/39005T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39005/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39005/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39005/E3.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39010": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39010/img_sorse.js",
+    "covers": [],
     "episodes": {},
     "logos": {
       "main": "",
@@ -5177,6 +12841,38 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39024": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39024/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/39024T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/39024T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/39024T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/39024T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/39024T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/39024T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39024/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39025": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39025/img_sorse.js",
@@ -5205,11 +12901,92 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39028": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39028/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/39028T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/39028T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/39028T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/39028T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/39028T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/39028T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39028/E24.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39029": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39029/img_sorse.js",
     "covers": [],
     "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39042": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39042/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/39042T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39042/E12.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -5274,6 +13051,78 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39053": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39053/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39059": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39059/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/39059T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/39059T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/39059T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/39059T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/39059T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/39059T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39059/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39066": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39066/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/39066T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/39066T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39066/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39067": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39067/img_sorse.js",
@@ -5300,9 +13149,12 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39067/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39067.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39067_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39067_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -5381,6 +13233,53 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39086/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39086.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39086_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39086_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39086_ja_2.png"
+      ],
+      "other": []
+    }
+  },
+  "39087": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39087/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/39087T13.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39087/E15.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -5413,6 +13312,45 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39088_ja.png"
       ],
+      "other": []
+    }
+  },
+  "39089": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39089/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/39089T13.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39089/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -5485,6 +13423,18 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39103": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39103/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39106": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39106/img_sorse.js",
@@ -5509,9 +13459,15 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39106/E11.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39106.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39106_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39106_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39106_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39106_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -5550,6 +13506,171 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39108": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39108/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/39108T1.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39108/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39142": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39142/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/39142T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/39142T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/39142T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/39142T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/39142T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39142/E19.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39144": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39144/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/39144T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/39144T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/39144T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/39144T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/39144T5.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E26.jpg",
+      "E27": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E27.jpg",
+      "E28": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E28.jpg",
+      "E29": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E29.jpg",
+      "E30": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E30.jpg",
+      "E31": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E31.jpg",
+      "E32": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E32.jpg",
+      "E33": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E33.jpg",
+      "E34": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E34.jpg",
+      "E35": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E35.jpg",
+      "E36": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E36.jpg",
+      "E37": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E37.jpg",
+      "E38": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E38.jpg",
+      "E39": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E39.jpg",
+      "E40": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E40.jpg",
+      "E41": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E41.jpg",
+      "E42": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E42.jpg",
+      "E43": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E43.jpg",
+      "E44": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E44.jpg",
+      "E45": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E45.jpg",
+      "E46": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E46.jpg",
+      "E47": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E47.jpg",
+      "E48": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E48.jpg",
+      "E49": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39144/E49.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39145": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39145/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/39145T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/39145T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/39145T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/39145T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/39145T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/39145T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39145/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39152": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39152/img_sorse.js",
@@ -5579,6 +13700,21 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39152/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39152/E12.jpg"
     },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39152.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39152_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39152_ja_2.png"
+      ],
+      "other": []
+    }
+  },
+  "39159": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39159/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -5670,9 +13806,19 @@ const imgSorseGeneral = {
       "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39186/E19.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_5.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_6.svg"
+      ],
       "other": []
     }
   },
@@ -5720,9 +13866,15 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39191/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39191.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39191_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39191_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39191_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39191_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -5753,12 +13905,21 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39195/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39195/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39195/E6.jpg",
-      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39195/E7.jpg"
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39195/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39195/E8.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39195.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39195_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39195_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39195_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39195_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39195_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39195_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -5800,6 +13961,55 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39204": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39204/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39208": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39208/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/39208T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39208/E14.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39213": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39213/img_sorse.js",
@@ -5836,6 +14046,48 @@ const imgSorseGeneral = {
       "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39213/E9.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39213.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39213_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39213_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39213_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39213_ja_4.png"
+      ],
+      "other": []
+    }
+  },
+  "39215": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39215/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39215/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39217": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39217/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -5871,6 +14123,18 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39245_ja.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39245_ja_2.svg"
       ],
+      "other": []
+    }
+  },
+  "39249": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39249/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -5911,9 +14175,18 @@ const imgSorseGeneral = {
       "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39292/E3.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292_ja_5.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39292_ja_6.svg"
+      ],
       "other": []
     }
   },
@@ -5938,9 +14211,12 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39298/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39298.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39298_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39298_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -5971,9 +14247,14 @@ const imgSorseGeneral = {
       "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39300/E14.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -6054,8 +14335,31 @@ const imgSorseGeneral = {
   "39318": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39318/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/39318T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/39318T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/39318T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39318/E18.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -6117,9 +14421,14 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39330/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39330.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39330_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39330_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39330_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -6209,9 +14518,17 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39359/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39359.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39359_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39359_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39359_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39359_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39359_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39359_ja_5.png"
+      ],
       "other": []
     }
   },
@@ -6282,6 +14599,18 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39380": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39380/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39390": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39390/img_sorse.js",
@@ -6304,9 +14633,15 @@ const imgSorseGeneral = {
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39390/E8.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39390.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39390_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39390_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39390_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39390_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -6376,9 +14711,15 @@ const imgSorseGeneral = {
       "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39406/E9.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39406.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39406_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39406_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39406_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39406_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39406_ja_5.png"
+      ],
       "other": []
     }
   },
@@ -6419,6 +14760,62 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39416/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ru_3.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ja_5.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39416_ja_6.svg"
+      ],
+      "other": []
+    }
+  },
+  "39417": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39417/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39418": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39418/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/39418T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/39418T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/39418T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39418/E16.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -6428,8 +14825,72 @@ const imgSorseGeneral = {
   "39419": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39419/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/39419T12.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E26.jpg",
+      "E27": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E27.jpg",
+      "E28": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E28.jpg",
+      "E29": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E29.jpg",
+      "E30": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E30.jpg",
+      "E31": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E31.jpg",
+      "E32": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E32.jpg",
+      "E33": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E33.jpg",
+      "E34": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E34.jpg",
+      "E35": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E35.jpg",
+      "E36": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E36.jpg",
+      "E37": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E37.jpg",
+      "E38": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E38.jpg",
+      "E39": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E39.jpg",
+      "E40": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E40.jpg",
+      "E41": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E41.jpg",
+      "E42": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E42.jpg",
+      "E43": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E43.jpg",
+      "E44": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E44.jpg",
+      "E45": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E45.jpg",
+      "E46": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E46.jpg",
+      "E47": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E47.jpg",
+      "E48": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E48.jpg",
+      "E49": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E49.jpg",
+      "E50": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39419/E50.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -6460,9 +14921,13 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39421/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39421.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39421_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39421_ja.png"
+      ],
       "other": []
     }
   },
@@ -6481,8 +14946,110 @@ const imgSorseGeneral = {
   "39427": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39427/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/39427T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/39427T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/39427T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/39427T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39427/E26.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39436": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39436/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/39436T20.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39436/E16.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39440": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39440/img_sorse.js",
     "covers": [],
-    "episodes": {},
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39440/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39440/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39440/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39440/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39440/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39440/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39440/E7.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -6505,6 +15072,60 @@ const imgSorseGeneral = {
   "39445": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39445/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/39445T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/39445T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/39445T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/39445T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/39445T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/39445T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39445/E22.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39448": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39448/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39459": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39459/img_sorse.js",
     "covers": [],
     "episodes": {},
     "logos": {
@@ -6579,8 +15200,54 @@ const imgSorseGeneral = {
   "39482": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39482/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/39482T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/39482T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/39482T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/39482T4.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39482/E9.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39485": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39485/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/39485T1.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39485/E16.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -6626,6 +15293,20 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39505/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39505.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39505_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "39514": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39514/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -6661,6 +15342,18 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39525": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39525/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39529": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39529/img_sorse.js",
@@ -6683,6 +15376,66 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39529/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39529/E12.jpg"
     },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39529.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39529_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "39577": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39577/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39624": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39624/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/39624T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39624/E12.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39625": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39625/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -6868,6 +15621,20 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39688/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39688.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39688_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "39706": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39706/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -6896,9 +15663,11 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39750/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39750.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39750_ja.png"
+      ],
       "other": []
     }
   },
@@ -6960,6 +15729,25 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39758/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39758.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39758_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39758_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39758_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39758_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39758_ja_3.png"
+      ],
+      "other": []
+    }
+  },
+  "39764": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39764/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -6989,6 +15777,44 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "39789": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39789/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/39789T11.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39789/E13.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "39805": {
     "bucket": "39000",
     "imgSorsePath": "Img/39000/39805/img_sorse.js",
@@ -7010,9 +15836,11 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39805/E10.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39805.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39805_ja.png"
+      ],
       "other": []
     }
   },
@@ -7043,6 +15871,18 @@ const imgSorseGeneral = {
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39809_ru.png",
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39809_ru_2.png"
       ],
+      "ja": [],
+      "other": []
+    }
+  },
+  "39811": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39811/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
       "ja": [],
       "other": []
     }
@@ -7084,9 +15924,13 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39815/E13.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39815.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39815_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39815_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39815_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -7324,9 +16168,14 @@ const imgSorseGeneral = {
       "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39864/E24.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39864.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39864_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39864_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39864_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39864_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -7425,9 +16274,15 @@ const imgSorseGeneral = {
       "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39867/E10.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39867.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39867_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39867_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39867_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39867_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -7480,9 +16335,21 @@ const imgSorseGeneral = {
       "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39868/E9.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ru_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ru_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ru_4.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ja_5.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39868_ja_6.png"
+      ],
       "other": []
     }
   },
@@ -7513,6 +16380,18 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39871_ja.png"
       ],
+      "other": []
+    }
+  },
+  "39882": {
+    "bucket": "39000",
+    "imgSorsePath": "Img/39000/39882/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -7663,9 +16542,15 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39995/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39995.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39995_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39995_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39995_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39995_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -7707,6 +16592,22 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40001/E12.jpg",
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40001/E13.jpg"
     },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40001.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40001_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40001_ja_2.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40001_ja_3.svg"
+      ],
+      "other": []
+    }
+  },
+  "40015": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40015/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -7800,6 +16701,26 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "40031": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40031/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40031/40031T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40031/40031T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40031/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40031/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40031/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40031/E4.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "40032": {
     "bucket": "40000",
     "imgSorsePath": "Img/40000/40032/img_sorse.js",
@@ -7857,6 +16778,71 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40054/E12.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja_5.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja_6.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja_7.svg",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40054_ja_8.svg"
+      ],
+      "other": []
+    }
+  },
+  "40072": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40072/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "40079": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40079/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/40079T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/40079T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/40079T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/40079T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/40079T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/40079T6.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40079/E24.jpg"
+    },
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -7899,9 +16885,14 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40114/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40114.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40114_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40114_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40114_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40114_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -7939,9 +16930,19 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40130/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_5.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_6.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_7.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_8.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40130_ja_9.svg"
+      ],
       "other": []
     }
   },
@@ -8045,6 +17046,40 @@ const imgSorseGeneral = {
   "40200": {
     "bucket": "40000",
     "imgSorsePath": "Img/40000/40200/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/40200T9.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40200/E8.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40200.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40200_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40200_ru_2.png"
+      ],
+      "ja": [],
+      "other": []
+    }
+  },
+  "40211": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40211/img_sorse.js",
     "covers": [],
     "episodes": {},
     "logos": {
@@ -8244,7 +17279,21 @@ const imgSorseGeneral = {
   "40299": {
     "bucket": "40000",
     "imgSorsePath": "Img/40000/40299/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/40299T13.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40299/E2.jpg",
@@ -8352,20 +17401,56 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40361/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40361.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40361_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40361_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40361_ja_2.png"
+      ],
       "other": []
     }
   },
   "40372": {
     "bucket": "40000",
     "imgSorsePath": "Img/40000/40372/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/40372T14.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40372/E12.jpg"
+    },
     "logos": {
-      "main": "",
-      "ru": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40372.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40372_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40372_ru_2.png"
+      ],
       "ja": [],
       "other": []
     }
@@ -8382,6 +17467,18 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40374/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40374/E6.jpg"
     },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "40392": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40392/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -8518,9 +17615,11 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40473/E13.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40473.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40473_ja.png"
+      ],
       "other": []
     }
   },
@@ -8576,15 +17675,62 @@ const imgSorseGeneral = {
       "other": []
     }
   },
-  "40526": {
+  "40489": {
     "bucket": "40000",
-    "imgSorsePath": "Img/40000/40526/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "imgSorsePath": "Img/40000/40489/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/40489T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/40489T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40489/E16.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
       "ja": [],
+      "other": []
+    }
+  },
+  "40526": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40526/img_sorse.js",
+    "covers": [],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40526/E9.jpg"
+    },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40526.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40526_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40526_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40526_ja.png"
+      ],
       "other": []
     }
   },
@@ -8603,12 +17749,19 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40533/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40533/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40533/E6.jpg",
-      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40533/E7.jpg"
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40533/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40533/E8.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40533.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40533_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40533_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40533_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40533_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -8661,6 +17814,20 @@ const imgSorseGeneral = {
       "ja": [
         "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40535_ja.png"
       ],
+      "other": []
+    }
+  },
+  "40536": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40536/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40536/40536T1.jpg"
+    ],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
       "other": []
     }
   },
@@ -8740,9 +17907,16 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40558/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40558.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40558_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40558_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40558_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40558_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40558_ja_4.svg"
+      ],
       "other": []
     }
   },
@@ -8846,9 +18020,15 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40593/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40593.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40593_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40593_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40593_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40593_ja_3.svg"
+      ],
       "other": []
     }
   },
@@ -8879,9 +18059,11 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40594/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40594.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40594_ja.png"
+      ],
       "other": []
     }
   },
@@ -8899,6 +18081,20 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40599/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40599/E5.jpg"
     },
+    "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40599.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40599_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "40602": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40602/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -8973,9 +18169,15 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40638/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40638.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40638_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40638_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40638_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40638_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -9048,9 +18250,16 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40680/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40680.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40680_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40680_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40680_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40680_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40680_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -9079,6 +18288,18 @@ const imgSorseGeneral = {
       "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40709/E11.jpg",
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40709/E12.jpg"
     },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "40713": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40713/img_sorse.js",
+    "covers": [],
+    "episodes": {},
     "logos": {
       "main": "",
       "ru": [],
@@ -9150,11 +18371,91 @@ const imgSorseGeneral = {
       "other": []
     }
   },
+  "40741": {
+    "bucket": "40000",
+    "imgSorsePath": "Img/40000/40741/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/40741T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/40741T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40741/E26.jpg"
+    },
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
   "40776": {
     "bucket": "40000",
     "imgSorsePath": "Img/40000/40776/img_sorse.js",
     "covers": [],
-    "episodes": {},
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E26.jpg",
+      "E27": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E27.jpg",
+      "E28": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E28.jpg",
+      "E29": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E29.jpg",
+      "E30": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E30.jpg",
+      "E31": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E31.jpg",
+      "E32": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E32.jpg",
+      "E33": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E33.jpg",
+      "E34": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E34.jpg",
+      "E35": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E35.jpg",
+      "E36": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E36.jpg",
+      "E37": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40776/E37.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -9431,11 +18732,35 @@ const imgSorseGeneral = {
   "40989": {
     "bucket": "40000",
     "imgSorsePath": "Img/40000/40989/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/40989T8.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/40000/40989/E12.jpg"
+    },
     "logos": {
-      "main": "",
-      "ru": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40989.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/40989_ru.png"
+      ],
       "ja": [],
       "other": []
     }
@@ -9455,8 +18780,29 @@ const imgSorseGeneral = {
   "41004": {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41004/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/41004T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/41004T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/41004T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41004/E16.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -9514,21 +18860,43 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41020/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41020.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41020_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41020_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41020_ja_3.png"
+      ],
       "other": []
     }
   },
   "41040": {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41040/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/41040T10.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41040/E1.jpg"
+    },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41040.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41040_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41040_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41040_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41040_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -9666,6 +19034,23 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41155/E13.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41155.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41155_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41155_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41155_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "41189": {
+    "bucket": "41000",
+    "imgSorsePath": "Img/41000/41189/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -9726,9 +19111,11 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41200/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41200.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41200_ja.png"
+      ],
       "other": []
     }
   },
@@ -9767,9 +19154,13 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41210/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41210.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41210_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41210_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41210_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -9834,8 +19225,32 @@ const imgSorseGeneral = {
   "41247": {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41247/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/41247T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/41247T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/41247T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/41247T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/41247T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/41247T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/41247T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41247/E15.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -9975,15 +19390,33 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41270/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41270.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41270_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41270_ja_2.png"
+      ],
       "other": []
     }
   },
   "41272": {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41272/img_sorse.js",
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41272/41272T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41272/41272T2.jpg"
+    ],
+    "episodes": {},
+    "logos": {
+      "main": "",
+      "ru": [],
+      "ja": [],
+      "other": []
+    }
+  },
+  "41281": {
+    "bucket": "41000",
+    "imgSorsePath": "Img/41000/41281/img_sorse.js",
     "covers": [],
     "episodes": {},
     "logos": {
@@ -10106,8 +19539,19 @@ const imgSorseGeneral = {
   "41310": {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41310/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/41310T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/41310T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/41310T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/41310T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/41310T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/41310T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/41310T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41310/E2.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -10155,7 +19599,33 @@ const imgSorseGeneral = {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41324/img_sorse.js",
     "covers": [],
-    "episodes": {},
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41324/E25.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -10179,10 +19649,25 @@ const imgSorseGeneral = {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41332/img_sorse.js",
     "covers": [],
-    "episodes": {},
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41332/E12.jpg"
+    },
     "logos": {
-      "main": "",
-      "ru": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41332.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41332_ru.png"
+      ],
       "ja": [],
       "other": []
     }
@@ -10202,8 +19687,37 @@ const imgSorseGeneral = {
   "41348": {
     "bucket": "41000",
     "imgSorsePath": "Img/41000/41348/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/41348T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/41348T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/41348T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/41348T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/41348T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/41348T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/41348T7.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41348/E20.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -10300,9 +19814,15 @@ const imgSorseGeneral = {
       "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41361/E20.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41361.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41361_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41361_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41361_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41361_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -10355,12 +19875,16 @@ const imgSorseGeneral = {
       "E39": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41362/E39.jpg",
       "E40": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41362/E40.jpg",
       "E41": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41362/E41.jpg",
-      "E42": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41362/E42.jpg"
+      "E42": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41362/E42.jpg",
+      "E43": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41362/E43.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41362.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41362_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41362_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -10491,6 +20015,20 @@ const imgSorseGeneral = {
       "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41402/E21.jpg"
     },
     "logos": {
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41402.png",
+      "ru": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41402_ja.png"
+      ],
+      "other": []
+    }
+  },
+  "41418": {
+    "bucket": "41000",
+    "imgSorsePath": "Img/41000/41418/img_sorse.js",
+    "covers": [],
+    "episodes": {},
+    "logos": {
       "main": "",
       "ru": [],
       "ja": [],
@@ -10598,9 +20136,13 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41439/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41439.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41439_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41439_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41439_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -10727,12 +20269,15 @@ const imgSorseGeneral = {
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41458/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41458/E7.jpg",
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41458/E8.jpg",
-      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41458/E9.jpg"
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41458/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41458/E10.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41458.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41458_ja.png"
+      ],
       "other": []
     }
   },
@@ -10808,9 +20353,12 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41468/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41468.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41468_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41468_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -10881,9 +20429,15 @@ const imgSorseGeneral = {
       "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41530/E9.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41530.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41530_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41530_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41530_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41530_ja_3.png"
+      ],
       "other": []
     }
   },
@@ -11038,12 +20592,17 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41677/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41677/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41677/E6.jpg",
-      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41677/E7.jpg"
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41677/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41677/E8.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41677.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41677_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41677_ja.png"
+      ],
       "other": []
     }
   },
@@ -11270,9 +20829,13 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41788/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41788.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41788_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41788_ja.png"
+      ],
       "other": []
     }
   },
@@ -11407,9 +20970,13 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41809/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41809.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41809_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41809_ja.png"
+      ],
       "other": []
     }
   },
@@ -11449,9 +21016,11 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41811/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41811.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41811_ja.png"
+      ],
       "other": []
     }
   },
@@ -11477,12 +21046,18 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41812/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41812/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41812/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41812/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41812/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41812/E9.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41812.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41812_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41812_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41812_ja.png"
+      ],
       "other": []
     }
   },
@@ -11498,9 +21073,11 @@ const imgSorseGeneral = {
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41878/E2.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41878.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41878_ja.png"
+      ],
       "other": []
     }
   },
@@ -11520,12 +21097,17 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41892/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41892/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41892/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41892/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41892/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41892/E9.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41892.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41892_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41892_ja.png"
+      ],
       "other": []
     }
   },
@@ -11555,9 +21137,13 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41893/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41893.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41893_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41893_ja.png"
+      ],
       "other": []
     }
   },
@@ -11639,12 +21225,18 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41925/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41925/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41925/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41925/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41925/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41925/E9.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41925.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41925_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41925_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41925_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -11679,9 +21271,11 @@ const imgSorseGeneral = {
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/41000/41932/E8.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41932.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/41932_ja.png"
+      ],
       "other": []
     }
   },
@@ -11945,9 +21539,12 @@ const imgSorseGeneral = {
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42164/E7.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42164.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42164_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42164_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -11990,8 +21587,36 @@ const imgSorseGeneral = {
   "42209": {
     "bucket": "42000",
     "imgSorsePath": "Img/42000/42209/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/42209T23.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42209/E3.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -12334,9 +21959,11 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42335/E13.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42335.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42335_ja.png"
+      ],
       "other": []
     }
   },
@@ -12419,12 +22046,18 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42426/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42426/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42426/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42426/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42426/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42426/E9.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42426.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42426_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42426_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42426_ja_2.png"
+      ],
       "other": []
     }
   },
@@ -12443,12 +22076,103 @@ const imgSorseGeneral = {
   "42437": {
     "bucket": "42000",
     "imgSorsePath": "Img/42000/42437/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T14.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T15.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T16.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T17.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T18.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T19.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T20.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T21.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T22.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T23.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T24.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T25.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T26.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T27.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T28.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T29.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T30.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T31.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T32.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T33.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T34.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T35.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T36.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T37.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T38.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T39.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T40.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T41.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T42.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T43.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T44.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T45.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T46.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T47.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T48.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T49.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T50.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T51.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T52.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T53.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T54.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T55.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T56.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T57.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T58.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T59.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/42437T60.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42437/E19.jpg"
+    },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ru.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ru_2.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ja_4.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ja_5.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42437_ja_6.svg"
+      ],
       "other": []
     }
   },
@@ -12493,9 +22217,16 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42440/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42440.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42440_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42440_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42440_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42440_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42440_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -12523,27 +22254,47 @@ const imgSorseGeneral = {
       "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42441/E13.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42441.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42441_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42441_ja.png"
+      ],
       "other": []
     }
   },
   "42442": {
     "bucket": "42000",
     "imgSorsePath": "Img/42000/42442/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/42442T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/42442T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/42442T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/42442T4.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E2.jpg",
       "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E3.jpg",
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E4.jpg",
-      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E5.jpg"
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42442/E12.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42442.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42442_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42442_ja.png"
+      ],
       "other": []
     }
   },
@@ -12634,12 +22385,28 @@ const imgSorseGeneral = {
   "42781": {
     "bucket": "42000",
     "imgSorsePath": "Img/42000/42781/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42781/42781T10.jpg"
+    ],
     "episodes": {},
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42781.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42781_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42781_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42781_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/42781_ja_4.png"
+      ],
       "other": []
     }
   },
@@ -12682,8 +22449,22 @@ const imgSorseGeneral = {
   "43045": {
     "bucket": "43000",
     "imgSorsePath": "Img/43000/43045/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/43045T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/43045T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/43045T3.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43045/E9.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -13127,12 +22908,15 @@ const imgSorseGeneral = {
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43686/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43686/E7.jpg",
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43686/E8.jpg",
-      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43686/E9.jpg"
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43686/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43686/E10.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43686.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43686_ja.png"
+      ],
       "other": []
     }
   },
@@ -13247,8 +23031,29 @@ const imgSorseGeneral = {
   "43795": {
     "bucket": "43000",
     "imgSorsePath": "Img/43000/43795/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/43795T13.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43795/E6.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -13414,12 +23219,18 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43934/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43934/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43934/E6.jpg",
-      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43934/E7.jpg"
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43934/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43934/E8.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43934.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43934_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43934_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43934_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43934_ja_4.svg"
+      ],
       "other": []
     }
   },
@@ -13443,12 +23254,15 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43935/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43935/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43935/E6.jpg",
-      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43935/E7.jpg"
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43935/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43935/E8.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43935.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43935_ja.png"
+      ],
       "other": []
     }
   },
@@ -13531,9 +23345,16 @@ const imgSorseGeneral = {
       "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/43000/43999/E9.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43999.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43999_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43999_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43999_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43999_ja_3.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/43999_ja_4.svg"
+      ],
       "other": []
     }
   },
@@ -13576,19 +23397,42 @@ const imgSorseGeneral = {
   "44064": {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44064/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44064/44064T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44064/44064T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44064/44064T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44064/44064T4.jpg"
+    ],
     "episodes": {},
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44064.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44064_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44064_ja_2.png"
+      ],
       "other": []
     }
   },
   "44101": {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44101/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T6.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T7.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T8.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T9.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T10.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T11.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T12.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T13.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/44101T14.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/E2.jpg",
@@ -13604,9 +23448,13 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44101/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44101.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44101_ja.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44101_ja_2.png",
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44101_ja_3.svg"
+      ],
       "other": []
     }
   },
@@ -13625,7 +23473,10 @@ const imgSorseGeneral = {
   "44140": {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44140/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/44140T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/44140T2.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/E2.jpg",
@@ -13641,9 +23492,11 @@ const imgSorseGeneral = {
       "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/E12.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44140.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44140_ja.png"
+      ],
       "other": []
     }
   },
@@ -13687,11 +23540,21 @@ const imgSorseGeneral = {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44255/img_sorse.js",
     "covers": [],
-    "episodes": {},
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44255/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44255/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44255/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44255/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44255/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44255/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44255/E7.jpg"
+    },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44255.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44255_ja.png"
+      ],
       "other": []
     }
   },
@@ -13705,7 +23568,41 @@ const imgSorseGeneral = {
       "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E3.jpg",
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E5.jpg",
-      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E6.jpg"
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E16.jpg",
+      "E17": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E17.jpg",
+      "E18": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E18.jpg",
+      "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E19.jpg",
+      "E20": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E20.jpg",
+      "E21": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E21.jpg",
+      "E22": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E22.jpg",
+      "E23": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E23.jpg",
+      "E24": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E24.jpg",
+      "E25": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E25.jpg",
+      "E26": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E26.jpg",
+      "E27": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E27.jpg",
+      "E28": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E28.jpg",
+      "E29": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E29.jpg",
+      "E30": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E30.jpg",
+      "E31": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E31.jpg",
+      "E32": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E32.jpg",
+      "E33": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E33.jpg",
+      "E34": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E34.jpg",
+      "E35": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E35.jpg",
+      "E36": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E36.jpg",
+      "E37": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E37.jpg",
+      "E38": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E38.jpg",
+      "E39": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E39.jpg",
+      "E40": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44285/E40.jpg"
     },
     "logos": {
       "main": "",
@@ -13762,7 +23659,9 @@ const imgSorseGeneral = {
   "44307": {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44307/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/44307T1.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E2.jpg",
@@ -13772,12 +23671,15 @@ const imgSorseGeneral = {
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E7.jpg",
       "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E8.jpg",
-      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E9.jpg"
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44307/E10.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44307.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44307_ja.png"
+      ],
       "other": []
     }
   },
@@ -13796,8 +23698,28 @@ const imgSorseGeneral = {
   "44314": {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44314/img_sorse.js",
-    "covers": [],
-    "episodes": {},
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/44314T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/44314T2.jpg"
+    ],
+    "episodes": {
+      "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E1.jpg",
+      "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E2.jpg",
+      "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E3.jpg",
+      "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E4.jpg",
+      "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E5.jpg",
+      "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E6.jpg",
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E9.jpg",
+      "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E10.jpg",
+      "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E11.jpg",
+      "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E12.jpg",
+      "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E13.jpg",
+      "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E14.jpg",
+      "E15": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E15.jpg",
+      "E16": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44314/E16.jpg"
+    },
     "logos": {
       "main": "",
       "ru": [],
@@ -13913,12 +23835,17 @@ const imgSorseGeneral = {
   "44441": {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44441/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44441/44441T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44441/44441T2.jpg"
+    ],
     "episodes": {},
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44441.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44441_ja.png"
+      ],
       "other": []
     }
   },
@@ -14009,7 +23936,10 @@ const imgSorseGeneral = {
   "44577": {
     "bucket": "44000",
     "imgSorsePath": "Img/44000/44577/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44577/44577T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44577/44577T2.jpg"
+    ],
     "episodes": {},
     "logos": {
       "main": "",
@@ -14285,7 +24215,12 @@ const imgSorseGeneral = {
   "45305": {
     "bucket": "45000",
     "imgSorsePath": "Img/45000/45305/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/45305T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/45305T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/45305T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/45305T4.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E2.jpg",
@@ -14294,12 +24229,15 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45305/E9.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/45305.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/45305_ja.png"
+      ],
       "other": []
     }
   },
@@ -14342,12 +24280,16 @@ const imgSorseGeneral = {
   "45327": {
     "bucket": "45000",
     "imgSorsePath": "Img/45000/45327/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/45000/45327/45327T1.jpg"
+    ],
     "episodes": {},
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/45327.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/45327_ja.png"
+      ],
       "other": []
     }
   },
@@ -14414,7 +24356,11 @@ const imgSorseGeneral = {
   "46598": {
     "bucket": "46000",
     "imgSorsePath": "Img/46000/46598/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/46598T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/46598T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/46598T3.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E2.jpg",
@@ -14423,19 +24369,29 @@ const imgSorseGeneral = {
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E6.jpg",
       "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E7.jpg",
-      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E8.jpg"
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E8.jpg",
+      "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46598/E9.jpg"
     },
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/46598.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/46598_ja.png"
+      ],
       "other": []
     }
   },
   "46892": {
     "bucket": "46000",
     "imgSorsePath": "Img/46000/46892/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/46892T1.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/46892T2.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/46892T3.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/46892T4.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/46892T5.jpg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/46892T6.jpg"
+    ],
     "episodes": {
       "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E1.jpg",
       "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E2.jpg",
@@ -14443,12 +24399,17 @@ const imgSorseGeneral = {
       "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E4.jpg",
       "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E5.jpg",
       "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E6.jpg",
-      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E7.jpg"
+      "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E7.jpg",
+      "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/46000/46892/E8.jpg"
     },
     "logos": {
-      "main": "",
-      "ru": [],
-      "ja": [],
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/46892.png",
+      "ru": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/46892_ru.png"
+      ],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/46892_ja.png"
+      ],
       "other": []
     }
   },
@@ -14638,12 +24599,16 @@ const imgSorseGeneral = {
   "47534": {
     "bucket": "47000",
     "imgSorsePath": "Img/47000/47534/img_sorse.js",
-    "covers": [],
+    "covers": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/47000/47534/47534T1.jpg"
+    ],
     "episodes": {},
     "logos": {
-      "main": "",
+      "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/47534.png",
       "ru": [],
-      "ja": [],
+      "ja": [
+        "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/47534_ja.png"
+      ],
       "other": []
     }
   },
