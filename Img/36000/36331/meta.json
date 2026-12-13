@@ -7,10 +7,10 @@
   "type": "tv",
   "numberOfEpisodes": 12,
   "titles": {
-    "romaji": "Yofukashi no Uta Season 2",
     "ru": "Песнь ночных сов 2 сезон",
-    "ja": "よふかしのうた Season2",
-    "en": "Call of the Night Season 2"
+    "romaji": "Yofukashi no Uta Season 2",
+    "en": "Call of the Night Season 2",
+    "ja": "よふかしのうた Season2"
   },
   "kitsuId": null,
   "tmdbId": 138357,

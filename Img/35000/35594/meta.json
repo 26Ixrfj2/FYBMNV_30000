@@ -7,10 +7,10 @@
   "type": "movie",
   "numberOfEpisodes": 1,
   "titles": {
-    "romaji": "Chainsaw Man Movie: Reze-hen",
     "ru": "Человек-бензопила: Резе",
-    "ja": "劇場版 チェンソーマン レゼ篇",
-    "en": "Chainsaw Man – The Movie: Reze Arc"
+    "romaji": "Chainsaw Man Movie: Reze-hen",
+    "en": "Chainsaw Man – The Movie: Reze Arc",
+    "ja": "劇場版 チェンソーマン レゼ篇"
   },
   "kitsuId": null,
   "tmdbId": 1218925,

@@ -1,0 +1,63 @@
+const imgSorse = {
+  "id": 35513,
+  "bucket": "35000",
+  "covers": [
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T1.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T2.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T3.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T4.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T5.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T6.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T7.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T8.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T9.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T10.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T11.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T12.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T13.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T14.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T15.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T16.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T17.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T18.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T19.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T20.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T21.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T22.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T23.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T24.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T25.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T26.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T27.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T28.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T29.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T30.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T31.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513T32.jpg"
+  ],
+  "episodes": {
+    "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E1.jpg",
+    "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E2.jpg",
+    "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E3.jpg",
+    "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E4.jpg",
+    "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E5.jpg",
+    "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E6.jpg",
+    "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E7.jpg",
+    "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E8.jpg",
+    "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E9.jpg",
+    "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E10.jpg",
+    "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E11.jpg",
+    "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E12.jpg",
+    "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/E13.jpg"
+  },
+  "logos": {
+    "main": "",
+    "ru": [],
+    "ja": [],
+    "other": []
+  },
+  "other": [
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/35000/35513/35513_anilist.jpg"
+  ]
+};
