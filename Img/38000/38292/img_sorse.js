@@ -16,12 +16,20 @@ const imgSorse = {
     "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E6.jpg",
     "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E7.jpg",
     "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E8.jpg",
-    "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E9.jpg"
+    "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E9.jpg",
+    "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/38000/38292/E10.jpg"
   },
   "logos": {
-    "main": "",
-    "ru": [],
-    "ja": [],
+    "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292.png",
+    "ru": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ru.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ru_2.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ru_3.png"
+    ],
+    "ja": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ja.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/38292_ja_2.png"
+    ],
     "other": []
   },
   "other": [

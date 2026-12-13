@@ -1,145 +1,145 @@
 const episodesData = {
   "E1": {
     "title": "Ещё один демон Аномального класса",
-    "desc": "Аномальный класс в полном составе должен достичь четвёртого ранга…",
+    "desc": "Аномальный класс в полном составе должен достичь четвёртого ранга… Читать ещё",
     "duration": "25мин",
     "date": "04.04.2026"
   },
   "E2": {
     "title": "Вызов тринадцати",
-    "desc": "Аномальный класс пытается понять, что им поставить на праздник…",
+    "desc": "Аномальный класс пытается понять, что им поставить на праздник… Читать ещё",
     "duration": "25мин",
     "date": "11.04.2026"
   },
   "E3": {
     "title": "Суть демонов-айдолов",
-    "desc": "Кероли берётся подготовить класс к выступлению, но это довольно непростая задача…",
+    "desc": "Кероли берётся подготовить класс к выступлению, но это довольно непростая задача… Читать ещё",
     "duration": "25мин",
     "date": "18.04.2026"
   },
   "E4": {
-    "title": "We Can't See Him, But...",
-    "desc": "Iruma wants to have a chat with Purson.",
+    "title": "Не видно, но…",
+    "desc": "…но Пурсон любой ценой должен стать звездой выступления! Правда, обрадуется ли этому его отец? Читать ещё",
     "duration": "25мин",
     "date": "25.04.2026"
   },
   "E5": {
-    "title": "Let's Have a Chat",
-    "desc": "Purson has disappeared, but Iruma doesn’t give up and decides to talk with him.",
+    "title": "Разговор",
+    "desc": "Музыкальный фестиваль на носу! Удастся ли Аномальному классу выступить в полном составе? Читать ещё",
     "duration": "25мин",
     "date": "02.05.2026"
   },
   "E6": {
-    "title": "The Music Festival: Showtime!!",
-    "desc": "Suzuki Iruma and all thirteen students of the Misfit Class must perform to reach Rank 4 at the Music Festival.",
+    "title": "Музыкальный фестиваль",
+    "desc": "У одного из членов жюри появились вопросы к Ируме! Но сможет ли он на них ответить? Читать ещё",
     "duration": "25мин",
     "date": "09.05.2026"
   },
   "E7": {
     "title": "Ковёр Лилит",
-    "desc": "Время пришло! Аномальному классу пора выйти на сцену…",
+    "desc": "Время пришло! Аномальному классу пора выйти на сцену… Читать ещё",
     "duration": "25мин",
     "date": "16.05.2026"
   },
   "E8": {
     "title": "Фейерверк победы",
-    "desc": "Выступление закончено! Ребятам осталось лишь дождаться оценки жюри…",
+    "desc": "Выступление закончено! Ребятам осталось лишь дождаться оценки жюри… Читать ещё",
     "duration": "25мин",
     "date": "23.05.2026"
   },
   "E9": {
     "title": "В глубине глаз",
-    "desc": "Пока Ирума празднует с одноклассниками победу, в пустом кабинете ожидает тот, кого в школе быть не должно…",
+    "desc": "Пока Ирума празднует с одноклассниками победу, в пустом кабинете ожидает тот, кого в школе быть не должно… Читать ещё",
     "duration": "25мин",
     "date": "30.05.2026"
   },
   "E10": {
-    "title": "Triple Love Squad",
-    "desc": "Iruma and Asmodeus spend the day together having fun.",
+    "title": "Любовное трио",
+    "desc": "Ирума и Асмодей отправляются на совместную прогулку, чтобы приятно провести время в городе. Читать ещё",
     "duration": "25мин",
     "date": "06.06.2026"
   },
   "E11": {
-    "title": "Best Friend Meeting / Lead's Flirting Meeting",
-    "desc": "Iruma explains friendship to the class, while Lead seeks advice on getting closer to Elizabetta.",
+    "title": "Собрание лучших друзей / Совещание Лида по флирту",
+    "desc": "Асмодей намеревается объяснить одноклассникам, что такое друзья и в чём разница между обычным другом и лучшим. Читать ещё",
     "duration": "25мин",
     "date": "13.06.2026"
   },
   "E12": {
-    "title": "One-Year Distance and One-Centimeter Distance",
-    "desc": "Ameri goes to the Deviculum and contemplates her current distance with Iruma.",
+    "title": "На расстоянии года и одного сантиметра",
+    "desc": "В глазах всей школы Амели Азазель недоступна и безупречна! Но что скрывается за её маской спокойствия? Читать ещё",
     "duration": "25мин",
     "date": "20.06.2026"
   },
   "E13": {
-    "title": "Suzuki Iruma's Exorcibration",
-    "desc": "Iruma-kun celebrates his birthday for the first time in the netherworld.",
+    "title": "Демонорождение Ирумы Судзуки",
+    "desc": "Учитель Балам приглашает Ируму на разговор. Читать ещё",
     "duration": "25мин",
     "date": "27.06.2026"
   },
   "E14": {
-    "title": "Infiltrate the Teacher Dorms! / A New Member Joins the Girls?!",
-    "desc": "Iruma visits the teacher dorms and Naphula joins the girl squad.",
+    "title": "Тайком в учительскую общагу / Новенькая в женской компании",
+    "desc": "Какие тайны скрывает учительское общежитие? И как туда попасть ученику?! Читать ещё",
     "duration": "25мин",
     "date": "04.07.2026"
   },
   "E15": {
-    "title": "The Laws of the Netherworld Dictate That One Takes After Their Master / Even Among Those Who Are Close...",
-    "desc": "Jazz tries to deal with his familiar and Lead teaches Asmodeus how to play video games.",
+    "title": "Закон Преисподней таков, что фамильяр на хозяина похож / Даже близкие духом…",
+    "desc": "У Джаза есть один ма-а-аленький секрет… И он очень не хочет, чтобы о нём кто-то узнал. Читать ещё",
     "duration": "25мин",
     "date": "11.07.2026"
   },
   "E16": {
-    "title": "A Misfit Casual Gathering / Netherworld Devotee",
-    "desc": "The Misfit Class has a party at Iruma's home and then Iruma helps Opera perform their daily duties.",
+    "title": "Аномальная вечеринка / Верующий из Преисподней",
+    "desc": "В Преисподней не знают, но у людей есть канун Нового года… Зато у демонов есть канун Новой луны! Читать ещё",
     "duration": "",
     "date": "18.07.2026"
   },
   "E17": {
-    "title": "The Great Heroes Gather",
-    "desc": "The Thirteen Crowns discuss their future and nominate candidates for the next Demon King.",
+    "title": "Сбор величайших",
+    "desc": "По воле дедушки Ирума отправляется на званый пир в Преисподней. Но что значит, там выбирают нового Князя?! Читать ещё",
     "duration": "25мин",
     "date": "25.07.2026"
   },
   "E18": {
-    "title": "Give the Youth All the Nutrients They Need / Crossing the Sunbeams Shining Through the Trees",
-    "desc": "The Dinner of the Thirteen Crowns occurs and then Iruma, Asmodeus, and Clara contemplate being second-years.",
+    "title": "Накормите молодых кандидатов / Свет сквозь листву",
+    "desc": "Ирума вместе со внуками именитых демонов попал на Тринадцатый ужин! Что же их там ждёт?! Читать ещё",
     "duration": "25мин",
     "date": "01.08.2026"
   },
   "E19": {
-    "title": "The Dem-dol Games",
-    "desc": "The Dem-dols Games begins.",
+    "title": "Большие демон-айдольские игры",
+    "desc": "Начинаются Большие демон-айдольские игры. Читать ещё",
     "duration": "25мин",
     "date": "22.08.2026"
   },
   "E20": {
-    "title": "Team Devimuse",
-    "desc": "Team Devimuse loses a member and gets an unlikely substitute.",
+    "title": "Команда «Девимьюз»",
+    "desc": "Сдержит ли Салливан обещание, которое дал Ируме?.. Читать ещё",
     "duration": "25мин",
     "date": "29.08.2026"
   },
   "E21": {
     "title": "Богатей и самоцвет",
-    "desc": "Большие демон-айдольские игры в разгаре! На арену выходит Ируми…",
+    "desc": "Большие демон-айдольские игры в разгаре! На арену выходит Ируми… Читать ещё",
     "duration": "25мин",
     "date": "05.09.2026"
   },
   "E22": {
-    "title": "The Proud Songstress",
-    "desc": "The Dem-Dol Games finally come to a close.",
+    "title": "Горделивая звезда",
+    "desc": "Большие игры подходят к концу! Впереди последнее соревнование… концерт! Читать ещё",
     "duration": "25мин",
     "date": "12.09.2026"
   },
   "E23": {
     "title": "Путь к трону Князя Тьмы",
-    "desc": "Ирума отправляется к Сабноку, чтобы побольше узнать о Князе…",
+    "desc": "Ирума отправляется к Сабноку, чтобы побольше узнать о Князе… Читать ещё",
     "duration": "25мин",
     "date": "19.09.2026"
   },
   "E24": {
     "title": "Грандиозные проводы",
-    "desc": "Ирума переходит во второй класс! И впереди первый учебный день…",
+    "desc": "Ирума переходит во второй класс! И впереди первый учебный день… Читать ещё",
     "duration": "25мин",
     "date": "26.09.2026"
   }
