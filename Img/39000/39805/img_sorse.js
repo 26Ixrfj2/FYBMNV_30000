@@ -19,9 +19,11 @@ const imgSorse = {
     "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39805/E10.jpg"
   },
   "logos": {
-    "main": "",
+    "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39805.png",
     "ru": [],
-    "ja": [],
+    "ja": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39805_ja.png"
+    ],
     "other": []
   },
   "other": [
