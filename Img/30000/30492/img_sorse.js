@@ -1,0 +1,60 @@
+const imgSorse = {
+  "id": 30492,
+  "bucket": "30000",
+  "covers": [
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T1.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T2.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T3.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T4.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T5.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T6.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T7.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T8.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T9.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T10.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T11.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T12.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T13.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T14.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T15.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T16.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T17.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T18.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T19.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T20.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T21.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T22.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T23.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T24.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T25.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T26.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T27.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T28.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T29.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492T30.jpg"
+  ],
+  "episodes": {
+    "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E1.jpg",
+    "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E2.jpg",
+    "E3": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E3.jpg",
+    "E4": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E4.jpg",
+    "E5": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E5.jpg",
+    "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E6.jpg",
+    "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E7.jpg",
+    "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E8.jpg",
+    "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E9.jpg",
+    "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E10.jpg",
+    "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E11.jpg",
+    "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/E12.jpg"
+  },
+  "logos": {
+    "main": "",
+    "ru": [],
+    "ja": [],
+    "other": []
+  },
+  "other": [
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/30000/30492/30492_anilist.jpg"
+  ]
+};

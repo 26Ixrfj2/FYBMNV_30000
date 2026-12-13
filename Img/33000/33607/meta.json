@@ -7,8 +7,9 @@
   "type": "tv",
   "numberOfEpisodes": 13,
   "titles": {
-    "romaji": "Medalist",
     "ru": "Медалистка",
+    "romaji": "Medalist",
+    "en": "Medalist",
     "ja": "メダリスト"
   },
   "kitsuId": null,

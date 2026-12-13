@@ -7,5 +7,5 @@ const parseSources = {
   "episodesParseUrl": "https://www.themoviedb.org/tv/237529/episode_group/6975c7d2ff3c3e485cab9910/group/6975c855a3aaa72404ae348a?language=ru-RU",
   "stillsSourceUrl": "https://www.themoviedb.org/tv/237529/episode_group/6975c7d2ff3c3e485cab9910/group/6975c855a3aaa72404ae348a",
   "episodesFile": "episodes.js",
-  "matchMode": "срез диапазона [1..13]"
+  "matchMode": "100% страница (старт + конец)"
 };
