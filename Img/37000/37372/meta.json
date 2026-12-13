@@ -7,10 +7,10 @@
   "type": "tv",
   "numberOfEpisodes": 13,
   "titles": {
-    "romaji": "Uma Musume: Cinderella Gray",
     "ru": "Девушки-пони: Серая Золушка",
-    "ja": "ウマ娘 シンデレラグレイ",
-    "en": "Umamusume: Cinderella Gray"
+    "romaji": "Uma Musume: Cinderella Gray",
+    "en": "Umamusume: Cinderella Gray",
+    "ja": "ウマ娘 シンデレラグレイ"
   },
   "kitsuId": null,
   "tmdbId": 262700,

@@ -7,10 +7,10 @@
   "type": "tv",
   "numberOfEpisodes": 12,
   "titles": {
-    "romaji": "Grand Blue Season 2",
     "ru": "Необъятный океан 2 сезон",
-    "ja": "ぐらんぶる Season 2",
-    "en": "Grand Blue Dreaming Season 2"
+    "romaji": "Grand Blue Season 2",
+    "en": "Grand Blue Dreaming Season 2",
+    "ja": "ぐらんぶる Season 2"
   },
   "kitsuId": null,
   "tmdbId": 79166,

@@ -7,10 +7,10 @@
   "type": "movie",
   "numberOfEpisodes": 1,
   "titles": {
-    "romaji": "Jujutsu Kaisen Movie: Kaigyoku/Gyokusetsu",
     "ru": "Магическая битва: Пагубный талант/Таланты умирают молодыми",
-    "ja": "劇場版総集編 呪術廻戦 懐玉・玉折",
-    "en": "Jujutsu Kaisen: Hidden Inventory/Premature Death"
+    "romaji": "Jujutsu Kaisen Movie: Kaigyoku/Gyokusetsu",
+    "en": "Jujutsu Kaisen: Hidden Inventory/Premature Death",
+    "ja": "劇場版総集編 呪術廻戦 懐玉・玉折"
   },
   "kitsuId": null,
   "tmdbId": 1338799,
