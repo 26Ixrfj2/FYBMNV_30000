@@ -82,9 +82,19 @@ const imgSorse = {
     "E19": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39186/E19.jpg"
   },
   "logos": {
-    "main": "",
-    "ru": [],
-    "ja": [],
+    "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186.png",
+    "ru": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ru.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ru_2.png"
+    ],
+    "ja": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_2.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_3.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_4.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_5.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39186_ja_6.svg"
+    ],
     "other": []
   },
   "other": [

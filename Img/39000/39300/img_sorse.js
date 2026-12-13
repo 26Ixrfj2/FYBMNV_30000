@@ -25,9 +25,14 @@ const imgSorse = {
     "E14": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/39000/39300/E14.jpg"
   },
   "logos": {
-    "main": "",
+    "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300.png",
     "ru": [],
-    "ja": [],
+    "ja": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja_2.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja_3.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/39300_ja_4.png"
+    ],
     "other": []
   },
   "other": [

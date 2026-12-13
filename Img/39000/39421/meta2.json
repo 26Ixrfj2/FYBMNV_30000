@@ -5,5 +5,7 @@
   "totalEpisodes": 13,
   "airedEpisodes": 13,
   "startDate": "07.01.2026",
-  "endDate": "25.03.2026"
+  "endDate": "25.03.2026",
+  "malStartDate": "07.01.2026",
+  "malEndDate": "25.03.2026"
 }

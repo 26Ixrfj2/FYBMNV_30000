@@ -1,0 +1,30 @@
+const parseSources = {
+  "tmdbId": 282157,
+  "tmdbTitleUrl": "https://www.themoviedb.org/tv/282157",
+  "backdropsUrl": "https://www.themoviedb.org/tv/282157/images/backdrops",
+  "logosRuUrl": "https://www.themoviedb.org/tv/282157/images/logos?image_language=ru",
+  "logosJaUrl": "https://www.themoviedb.org/tv/282157/images/logos?image_language=ja",
+  "episodesParseUrl": "https://www.themoviedb.org/tv/282157/season/1?language=ru-RU",
+  "stillsSourceUrl": "https://www.themoviedb.org/tv/282157/season/1",
+  "episodesFile": "episodes.js",
+  "matchMode": "100% страница (старт + конец)",
+  "redirectTo": "",
+  "episodeOriginals": {
+    "E1": "https://image.tmdb.org/t/p/original/lUoPZxQmcvFpvz0bL4RcLLFeGhr.jpg",
+    "E2": "https://image.tmdb.org/t/p/original/lQZsWfFArXHaorNlnwfUsIhY9kb.jpg",
+    "E3": "https://image.tmdb.org/t/p/original/9Y5Bs3Z40eg2nWuy7ivRkuKNCfy.jpg",
+    "E4": "https://image.tmdb.org/t/p/original/1cAN2EMGjEj02zIwaONhUE5Nqfd.jpg",
+    "E5": "https://image.tmdb.org/t/p/original/fRLo1nB0yLjUYfcBMgNXgVGlMH9.jpg",
+    "E6": "https://image.tmdb.org/t/p/original/p4Uf5ITPvb0sXiY90tra2Qsrvfy.jpg",
+    "E7": "https://image.tmdb.org/t/p/original/dSle3aXMzEv4mGyCtyBYHAvoBsl.jpg",
+    "E8": "https://image.tmdb.org/t/p/original/dE8SWe8Bf9rBXtlPXdUTPq4Z2zr.jpg",
+    "E9": "https://image.tmdb.org/t/p/original/erKgXdVhusiGopvI5pHgVsf4eBL.jpg",
+    "E10": "https://image.tmdb.org/t/p/original/90TRY3GJe1540jYqrFo1zWFf9Io.jpg",
+    "E11": "https://image.tmdb.org/t/p/original/o5QH7CQQOfmw9InnT0TVBfRIzIj.jpg",
+    "E12": "https://image.tmdb.org/t/p/original/kLGhrvaGiTx30785U4DvGZBPJ3b.jpg",
+    "E13": "https://image.tmdb.org/t/p/original/n0kYsSwsmlIpIQZSNoUAFPUEgS9.jpg",
+    "E14": "https://image.tmdb.org/t/p/original/z85hsCVy6mor0ZdlVj648oMBRRn.jpg",
+    "E15": "https://image.tmdb.org/t/p/original/fcRRcst3sL1VO8IvodbOOp6PCy6.jpg",
+    "E16": "https://image.tmdb.org/t/p/original/jWAx57IkOIoD9EXYl48obaKvKYm.jpg"
+  }
+};

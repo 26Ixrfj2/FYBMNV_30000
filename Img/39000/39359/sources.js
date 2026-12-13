@@ -7,5 +7,5 @@ const parseSources = {
   "episodesParseUrl": "https://www.themoviedb.org/tv/46437/season/6?language=ru-RU",
   "stillsSourceUrl": "https://www.themoviedb.org/tv/46437/season/6",
   "episodesFile": "episodes.js",
-  "matchMode": "100% страница (старт + конец)"
+  "matchMode": "срез диапазона [1..13]"
 };

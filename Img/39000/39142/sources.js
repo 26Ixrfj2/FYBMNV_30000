@@ -1,0 +1,33 @@
+const parseSources = {
+  "tmdbId": 259789,
+  "tmdbTitleUrl": "https://www.themoviedb.org/tv/259789",
+  "backdropsUrl": "https://www.themoviedb.org/tv/259789/images/backdrops",
+  "logosRuUrl": "https://www.themoviedb.org/tv/259789/images/logos?image_language=ru",
+  "logosJaUrl": "https://www.themoviedb.org/tv/259789/images/logos?image_language=ja",
+  "episodesParseUrl": "https://www.themoviedb.org/tv/259789/episode_group/67d67f1631678cc3f8016059/group/69a3e1125e2235c3c3ccd233?language=ru-RU",
+  "stillsSourceUrl": "https://www.themoviedb.org/tv/259789/episode_group/67d67f1631678cc3f8016059/group/69a3e1125e2235c3c3ccd233",
+  "episodesFile": "episodes.js",
+  "matchMode": "100% страница (старт + конец)",
+  "redirectTo": "",
+  "episodeOriginals": {
+    "E1": "https://image.tmdb.org/t/p/original/c44kIhOBnck5DBCCrHkSW5T1Rbf.jpg",
+    "E2": "https://image.tmdb.org/t/p/original/r3T2HACRe9ExbLUoWo1oiz83TCY.jpg",
+    "E3": "https://image.tmdb.org/t/p/original/agDVNGWlSn1P9we6vk6i19IBTo9.jpg",
+    "E4": "https://image.tmdb.org/t/p/original/fW4PIkV65grSNZD9mm2KClJSYs6.jpg",
+    "E5": "https://image.tmdb.org/t/p/original/dehrMghcDDqkYZaUkgj9ZJewWpJ.jpg",
+    "E6": "https://image.tmdb.org/t/p/original/3MSwZVGQZoJKfLeApeQZli3BFSH.jpg",
+    "E7": "https://image.tmdb.org/t/p/original/1XquETDKZ61xi2T7owNuKRQ6yAF.jpg",
+    "E8": "https://image.tmdb.org/t/p/original/rG59MfslvfaThjBSGrjey1PhOm6.jpg",
+    "E9": "https://image.tmdb.org/t/p/original/kdShm2gfnxmGY84ixtQgzHDyUTO.jpg",
+    "E10": "https://image.tmdb.org/t/p/original/2ajuINyNIW53rjee3Z8zd6tqRZ8.jpg",
+    "E11": "https://image.tmdb.org/t/p/original/ljsGIJbGulU6SKmcXrSU9uLQetX.jpg",
+    "E12": "https://image.tmdb.org/t/p/original/2cxIqjxLwFkohcM7TKlnO6VZoII.jpg",
+    "E13": "https://image.tmdb.org/t/p/original/jvWKwfzABoa8rZQHUTJbkppXaiz.jpg",
+    "E14": "https://image.tmdb.org/t/p/original/6sh1ADui4tIXFmMvl07qHjSAnGg.jpg",
+    "E15": "https://image.tmdb.org/t/p/original/9IG8YeMNng3u4IyDm2oQvNBshyf.jpg",
+    "E16": "https://image.tmdb.org/t/p/original/jG98dY0EEPWUA6tnQtKFJynQwCc.jpg",
+    "E17": "https://image.tmdb.org/t/p/original/zvWQRR0fyn0M3kYkgLWIc16QndO.jpg",
+    "E18": "https://image.tmdb.org/t/p/original/vD6cHAtUSJ5zK1p8kUqX3eXgMd0.jpg",
+    "E19": "https://image.tmdb.org/t/p/original/6ZMuVvBXzzG98QRfp7EcYWRNboe.jpg"
+  }
+};
