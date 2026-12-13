@@ -1,0 +1,14 @@
+const parseSources = {
+  "tmdbId": 1811255,
+  "mediaType": "movie",
+  "tmdbTitleUrl": "https://www.themoviedb.org/movie/1811255",
+  "backdropsUrl": "https://www.themoviedb.org/movie/1811255/images/backdrops",
+  "logosRuUrl": "https://www.themoviedb.org/movie/1811255/images/logos?image_language=ru",
+  "logosJaUrl": "https://www.themoviedb.org/movie/1811255/images/logos?image_language=ja",
+  "episodesParseUrl": "",
+  "stillsSourceUrl": "",
+  "episodesFile": "",
+  "matchMode": "movie (обложки и лого)",
+  "redirectTo": "",
+  "episodeOriginals": {}
+};

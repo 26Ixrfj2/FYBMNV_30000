@@ -1,7 +1,9 @@
 const imgSorse = {
   "id": 42522,
   "bucket": "42000",
-  "covers": [],
+  "covers": [
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/42000/42522/42522T1.jpg"
+  ],
   "episodes": {},
   "logos": {
     "main": "",
