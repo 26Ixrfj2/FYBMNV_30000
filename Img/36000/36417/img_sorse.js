@@ -103,12 +103,23 @@ const imgSorse = {
     "E6": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E6.jpg",
     "E7": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E7.jpg",
     "E8": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E8.jpg",
-    "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E9.jpg"
+    "E9": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E9.jpg",
+    "E10": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E10.jpg",
+    "E11": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E11.jpg",
+    "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E12.jpg",
+    "E13": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/36000/36417/E13.jpg"
   },
   "logos": {
-    "main": "",
-    "ru": [],
-    "ja": [],
+    "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417.png",
+    "ru": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ru.png"
+    ],
+    "ja": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja.png",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja_2.svg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja_3.svg",
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/36417_ja_4.svg"
+    ],
     "other": []
   },
   "other": [

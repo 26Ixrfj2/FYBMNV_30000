@@ -7,10 +7,10 @@
   "type": "tv",
   "numberOfEpisodes": 24,
   "titles": {
-    "romaji": "Kusuriya no Hitorigoto 2nd Season",
     "ru": "Монолог фармацевта 2 сезон",
-    "ja": "薬屋のひとりごと 第2期",
-    "en": "The Apothecary Diaries Season 2"
+    "romaji": "Kusuriya no Hitorigoto 2nd Season",
+    "en": "The Apothecary Diaries Season 2",
+    "ja": "薬屋のひとりごと 第2期"
   },
   "kitsuId": null,
   "tmdbId": 220542,
