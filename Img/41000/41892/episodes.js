@@ -36,14 +36,14 @@ const episodesData = {
     "date": "09.11.2026"
   },
   "E7": {
-    "title": "The One to Cast a Spell on the Princess Is a Witch",
-    "desc": "With only one month before her wedding, Billaura took Harij's word to heart and decided to make a bold move.",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "16.11.2026"
   },
   "E8": {
-    "title": "Witch of the Sleeping Forest",
-    "desc": "Finding it hard to believe that Rose ever gets to rest, Harij takes it upon himself to make sure she sleeps.",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "23.11.2026"
   },
@@ -52,23 +52,5 @@ const episodesData = {
     "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
     "duration": "24мин",
     "date": "30.11.2026"
-  },
-  "E10": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "24мин",
-    "date": "07.12.2026"
-  },
-  "E11": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "24мин",
-    "date": "14.12.2026"
-  },
-  "E12": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "24мин",
-    "date": "21.12.2026"
   }
 };

@@ -36,39 +36,21 @@ const episodesData = {
     "date": "11.11.2026"
   },
   "E7": {
-    "title": "I’ve Never Been to That Bakery Before, so I’ll Take This Opportunity to Stuff My Face With Melon Bread and Walk a Dog, Wahoo.",
-    "desc": "Margaret is excited to join the Blue Crystals, but she shuts down again when she believes she's been mislead.",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "18.11.2026"
   },
   "E8": {
-    "title": "That’s Opium! Nobody’s Going to Argue With You, and I’m Sure You Feel Like You’ve Gotten Stronger! But That’s Not Steroids... You’re Not Actually the Slightest Bit Stronger!",
-    "desc": "Rein and Lily visit Mirabelle's home to recruit her for a high-paying quest.",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "25.11.2026"
   },
   "E9": {
     "title": "",
     "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
+    "duration": "24мин",
     "date": "02.12.2026"
-  },
-  "E10": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "09.12.2026"
-  },
-  "E11": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "16.12.2026"
-  },
-  "E12": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "23.12.2026"
   }
 };

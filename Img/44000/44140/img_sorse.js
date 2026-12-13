@@ -1,7 +1,10 @@
 const imgSorse = {
   "id": 44140,
   "bucket": "44000",
-  "covers": [],
+  "covers": [
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/44140T1.jpg",
+    "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/44140T2.jpg"
+  ],
   "episodes": {
     "E1": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/E1.jpg",
     "E2": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/E2.jpg",
@@ -17,9 +20,11 @@ const imgSorse = {
     "E12": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/44000/44140/E12.jpg"
   },
   "logos": {
-    "main": "",
+    "main": "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44140.png",
     "ru": [],
-    "ja": [],
+    "ja": [
+      "https://huggingface.co/datasets/MXOTGTUASG/NfrldGjy/resolve/main/logo/44140_ja.png"
+    ],
     "other": []
   },
   "other": []

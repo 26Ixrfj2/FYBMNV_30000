@@ -30,45 +30,21 @@ const episodesData = {
     "date": "06.11.2026"
   },
   "E6": {
-    "title": "Honest Feelings",
-    "desc": "Yukari's jealousy tests Satoko's resolve to protect herself, and a friendship masks darker motives.",
+    "title": "",
+    "desc": "",
     "duration": "23мин",
     "date": "13.11.2026"
   },
   "E7": {
-    "title": "A Devil and His Heart",
-    "desc": "Satoko and Shinpei set sail for the mainland, but the island's gangsters won't let them go without a fight.",
+    "title": "",
+    "desc": "",
     "duration": "23мин",
     "date": "20.11.2026"
   },
   "E8": {
     "title": "",
     "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
+    "duration": "23мин",
     "date": "27.11.2026"
-  },
-  "E9": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "04.12.2026"
-  },
-  "E10": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "11.12.2026"
-  },
-  "E11": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "18.12.2026"
-  },
-  "E12": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "25.12.2026"
   }
 };

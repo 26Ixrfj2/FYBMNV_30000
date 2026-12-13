@@ -52,5 +52,11 @@ const episodesData = {
     "desc": "Lufas meets with Benetnasch. Sei's party investigates the centaurs. The Twelve Heavenly Stars fight Leon.",
     "duration": "24мин",
     "date": "28.11.2026"
+  },
+  "E10": {
+    "title": "The Goddess' Pawn Appeared!",
+    "desc": "The Twelve Heavenly Stars fight Leon while Sei's party rescues the centaur village.",
+    "duration": "24мин",
+    "date": "05.12.2026"
   }
 };

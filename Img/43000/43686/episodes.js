@@ -42,15 +42,21 @@ const episodesData = {
     "date": "13.11.2026"
   },
   "E8": {
-    "title": "Yatan's High Priest",
-    "desc": "Grid is asked to make the Divine Shield. He completes it, but the Yatan Church steals it.",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "20.11.2026"
   },
   "E9": {
-    "title": "Comrades in the Guild",
-    "desc": "Grid fights in a raid against Malaxus. Malaxus is almost defeated when he turns the tide with powerful magic…",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "27.11.2026"
+  },
+  "E10": {
+    "title": "",
+    "desc": "",
+    "duration": "24мин",
+    "date": "04.12.2026"
   }
 };

@@ -108,39 +108,21 @@ const episodesData = {
     "date": "07.11.2026"
   },
   "E19": {
-    "title": "The True Power of the Oldest Brother",
-    "desc": "Gen tells Ito how he really feels. But Ito pushes him away, as she hadn't considered that option yet...",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "14.11.2026"
   },
   "E20": {
-    "title": "Hearts Aligned, What's Next?",
-    "desc": "Now their feelings are mutual, but they're so busy studying and working that they barely get to talk.",
+    "title": "",
+    "desc": "",
     "duration": "24мин",
     "date": "21.11.2026"
   },
   "E21": {
     "title": "",
     "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
+    "duration": "24мин",
     "date": "28.11.2026"
-  },
-  "E22": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "05.12.2026"
-  },
-  "E23": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "12.12.2026"
-  },
-  "E24": {
-    "title": "",
-    "desc": "Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.",
-    "duration": "",
-    "date": "19.12.2026"
   }
 };

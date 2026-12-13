@@ -24,21 +24,27 @@ const episodesData = {
     "date": "01.11.2026"
   },
   "E5": {
-    "title": "Showdown of the Determined",
-    "desc": "The top of Seido's lineup looks to strike back against Inashiro.",
+    "title": "Битва нерушимых духом",
+    "desc": "Лучшие игроки «Сэйдо» идут в контратаку!",
     "duration": "24мин",
     "date": "08.11.2026"
   },
   "E6": {
-    "title": "The Team I Want to Be On",
-    "desc": "Narumiya tries to navigate out of a jam with the heart of Seido's order coming to the plate.",
+    "title": "Команда мечты",
+    "desc": "«Сэйдо» в атаке! Удастся ли им переломить ход игры?!",
     "duration": "24мин",
     "date": "15.11.2026"
   },
   "E7": {
-    "title": "Baton",
-    "desc": "Sawamura picks up where Furuya left off, but can he live up to the pressure?",
+    "title": "Эстафета",
+    "desc": "На носу уже седьмой иннинг, а у Фуруи под сто подач… Пора асу выходить на поле!",
     "duration": "24мин",
     "date": "22.11.2026"
+  },
+  "E8": {
+    "title": "Стая сильнейших",
+    "desc": "До развязки всего два иннинга! Кто же победит в ожесточённом матче?!",
+    "duration": "24мин",
+    "date": "29.11.2026"
   }
 };

@@ -240,15 +240,21 @@ const episodesData = {
     "date": "08.11.2026"
   },
   "E41": {
-    "title": "Mikuru's Answer",
-    "desc": "At Patisserie ChuChu, Anna and Mikuru are trying to make the Star Kiraring Brooch glow when Director Mafuru pulls up. Also known as the Proof of Dawn, Detective Mafuru’s sudden appearance throws the shop into a frenzy, but for some reason Mikuru looks conflicted.",
-    "duration": "24мин",
+    "title": "",
+    "desc": "",
+    "duration": "25мин",
     "date": "15.11.2026"
   },
   "E42": {
-    "title": "Sparkling Star Kiraring Brooch!",
-    "desc": "Mikuru has shut herself in her room, and Anna wonders why she won’t tell her what’s going on. Luluka and Jett-senpai encourage Mikuru to tell Anna the truth, and she decides to use the Pre-Kit Voice Memo to tell Anna about her past.",
-    "duration": "",
+    "title": "",
+    "desc": "",
+    "duration": "25мин",
     "date": "22.11.2026"
+  },
+  "E43": {
+    "title": "",
+    "desc": "",
+    "duration": "25мин",
+    "date": "29.11.2026"
   }
 };
